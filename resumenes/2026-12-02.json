@@ -1,0 +1,208 @@
+[
+  {
+    "cve": "BOCM-20261202-7",
+    "seccion": "I. COMUNIDAD DE MADRID",
+    "subseccion": "B) Autoridades y Personal",
+    "organismo": "CONSEJERÍA DE SANIDAD",
+    "suborganismo": "",
+    "tipo": "Puesto interino",
+    "texto": "Orden 1892/2026, de 23 de noviembre, de la Consejería de Sanidad, por la que se convoca, para su cobertura interina, un puesto de trabajo vacante en dicha Consejería y se prevé la constitución de lista de espera",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "ver cada puesto",
+      "grupo": "A (equivale a A1)",
+      "nivel_educativo": "",
+      "nivel": "Nivel CD 25",
+      "plazas": "1 puesto",
+      "sistema": "interinidad",
+      "plazo": "cinco días hábiles",
+      "puestos": [
+        {
+          "codigo": "800170",
+          "denominacion": "Tecnico superior de salud publica",
+          "unidad": "Consejeria Sanidad Viceconsejeria Sanidad Direccion General Salud Pública Laboratorio Regional de Salud Publica",
+          "grupo": "A (equivale a A1)",
+          "nivel_cd": "25",
+          "especifico": "16.623,96 €",
+          "procedencia": "COMUNIDAD DE MADRID",
+          "cuerpos": [
+            "Técnicos Superiores de Salud Pública Bioinformatica (Admon E)"
+          ],
+          "localidad": "Madrid",
+          "jornada": "MAÑANA",
+          "perfil": ""
+        }
+      ]
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/02/BOCM-20261202-7.PDF"
+  },
+  {
+    "cve": "BOCM-20261202-11",
+    "seccion": "I. COMUNIDAD DE MADRID",
+    "subseccion": "B) Autoridades y Personal",
+    "organismo": "CONSEJERÍA DE SANIDAD",
+    "suborganismo": "Hospital Universitario “12 de Octubre”",
+    "tipo": "Convocatoria puesto",
+    "texto": "Resolución de 16 de noviembre de 2026, de la Dirección-Gerencia del Hospital Universitario “12 de Octubre” del Servicio Madrileño de Salud, por la que se convoca un puesto de Coordinador/a de Urgencias, en este centro asistencial para su cobertura mediante nombramiento provisional",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "categoría de Médico de Urgencias Hospitalarias; Categoría Especialidad Situación administrativa desde la",
+      "grupo": "No consta en el texto",
+      "nivel_educativo": "",
+      "nivel": "No consta en el texto",
+      "plazas": "1",
+      "sistema": "libre designación, interinidad",
+      "plazo": "10 días hábiles a contar desde el siguiente al de la publicación de la Resolución, para subsanar los defectos apreciados, disponible tanto en la página web www"
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/02/BOCM-20261202-11.PDF"
+  },
+  {
+    "cve": "BOCM-20261202-20",
+    "seccion": "I. COMUNIDAD DE MADRID",
+    "subseccion": "B) Autoridades y Personal",
+    "organismo": "CONSEJERÍA DE MEDIO AMBIENTE, AGRICULTURA E INTERIOR",
+    "suborganismo": "Canal de Isabel II, S. A., M. P.",
+    "tipo": "Convocatoria proceso selectivo",
+    "texto": "Anuncio de 25 de noviembre de 2026, de Canal de Isabel II, S. A., M. P., por el que hace pública la convocatoria de proceso selectivo para la cobertura de puestos indefinidos por turno libre de 5 plazas",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "No consta en el texto",
+      "grupo": "No consta en el texto",
+      "nivel_educativo": "",
+      "nivel": "No consta en el texto",
+      "plazas": "5, 4, 1",
+      "sistema": "turno libre",
+      "plazo": "No consta en el texto"
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/02/BOCM-20261202-20.PDF"
+  },
+  {
+    "cve": "BOCM-20261202-60",
+    "seccion": "III. ADMINISTRACIÓN LOCAL",
+    "subseccion": "",
+    "organismo": "Ayuntamiento de Alcorcón",
+    "suborganismo": "",
+    "tipo": "Ofertas de empleo. Instituto Municipal de Empleo y Promoción Económica (IMEPE). Oferta empleo público",
+    "texto": "Alcorcón. Ofertas de empleo. Instituto Municipal de Empleo y Promoción Económica (IMEPE). Oferta empleo público",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "No consta en el texto",
+      "grupo": "No consta en el texto",
+      "nivel_educativo": "",
+      "nivel": "No consta en el texto",
+      "plazas": "No consta en el texto",
+      "sistema": "turno libre",
+      "plazo": "No consta en el texto"
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/02/BOCM-20261202-60.PDF"
+  },
+  {
+    "cve": "BOCM-20261202-63",
+    "seccion": "III. ADMINISTRACIÓN LOCAL",
+    "subseccion": "",
+    "organismo": "Ayuntamiento de Bustarviejo",
+    "suborganismo": "",
+    "tipo": "Ofertas de empleo. Proceso selectivo",
+    "texto": "Bustarviejo. Ofertas de empleo. Proceso selectivo",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "categoría profesional Peón",
+      "grupo": "No consta en el texto",
+      "nivel_educativo": "",
+      "nivel": "Nivel 3",
+      "plazas": "2",
+      "sistema": "concurso-oposición, turno libre",
+      "plazo": "veinte días hábiles contados desde el día siguiente al de la publicación del extracto de la convocatoria en el “Boletín Oficial del Estado”"
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/02/BOCM-20261202-63.PDF"
+  },
+  {
+    "cve": "BOCM-20261202-69",
+    "seccion": "III. ADMINISTRACIÓN LOCAL",
+    "subseccion": "",
+    "organismo": "Ayuntamiento de Parla",
+    "suborganismo": "",
+    "tipo": "Ofertas de empleo. Proceso selectivo",
+    "texto": "Parla. Ofertas de empleo. Proceso selectivo",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "categoría Técnico/a de Educación incluida; categoría Técnico/a de Educación de la plantilla",
+      "grupo": "No consta en el texto",
+      "nivel_educativo": "",
+      "nivel": "No consta en el texto",
+      "plazas": "1",
+      "sistema": "concurso-oposición",
+      "plazo": "No consta en el texto"
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/02/BOCM-20261202-69.PDF"
+  },
+  {
+    "cve": "BOCM-20261202-70",
+    "seccion": "III. ADMINISTRACIÓN LOCAL",
+    "subseccion": "",
+    "organismo": "Ayuntamiento de Rivas-Vaciamadrid",
+    "suborganismo": "",
+    "tipo": "Ofertas de empleo. Proceso selectivo",
+    "texto": "Rivas-Vaciamadrid. Ofertas de empleo. Proceso selectivo",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "No consta en el texto",
+      "grupo": "No consta en el texto",
+      "nivel_educativo": "",
+      "nivel": "No consta en el texto",
+      "plazas": "No consta en el texto",
+      "sistema": "concurso-oposición, turno libre",
+      "plazo": "No consta en el texto"
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/02/BOCM-20261202-70.PDF"
+  },
+  {
+    "cve": "BOCM-20261202-71",
+    "seccion": "III. ADMINISTRACIÓN LOCAL",
+    "subseccion": "",
+    "organismo": "Ayuntamiento de Rivas-Vaciamadrid",
+    "suborganismo": "",
+    "tipo": "Ofertas de empleo. Proceso selectivo",
+    "texto": "Rivas-Vaciamadrid. Ofertas de empleo. Proceso selectivo",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "No consta en el texto",
+      "grupo": "No consta en el texto",
+      "nivel_educativo": "",
+      "nivel": "No consta en el texto",
+      "plazas": "2",
+      "sistema": "concurso-oposición, turno libre",
+      "plazo": "No consta en el texto"
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/02/BOCM-20261202-71.PDF"
+  },
+  {
+    "cve": "BOCM-20261202-75",
+    "seccion": "III. ADMINISTRACIÓN LOCAL",
+    "subseccion": "",
+    "organismo": "Ayuntamiento de San Sebastián de los Reyes",
+    "suborganismo": "",
+    "tipo": "Ofertas de empleo. Proceso selectivo",
+    "texto": "San Sebastián de los Reyes. Ofertas de empleo. Proceso selectivo",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "No consta en el texto",
+      "grupo": "No consta en el texto",
+      "nivel_educativo": "",
+      "nivel": "No consta en el texto",
+      "plazas": "No consta en el texto",
+      "sistema": "concurso de méritos",
+      "plazo": "No consta en el texto"
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/02/BOCM-20261202-75.PDF"
+  }
+]
