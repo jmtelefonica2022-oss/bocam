@@ -1,0 +1,677 @@
+[
+  {
+    "cve": "BOCM-20261203-1",
+    "seccion": "I. COMUNIDAD DE MADRID",
+    "subseccion": "B) Autoridades y Personal",
+    "organismo": "CONSEJERÍA DE PRESIDENCIA, JUSTICIA Y ADMINISTRACIÓN LOCAL",
+    "suborganismo": "",
+    "tipo": "Concurso de méritos",
+    "texto": "Orden de 25 de noviembre de 2026, del Consejero de Presidencia, Justicia y Administración Local, por la que se aprueba convocatoria pública para la provisión de varios puestos de trabajo vacantes en la Consejería de Presidencia, Justicia y Administración Local por el procedimiento de Concurso de Méritos",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "ver cada puesto",
+      "grupo": "A/B (equivale a A1/A2)",
+      "nivel_educativo": "",
+      "nivel": "Nivel CD 25",
+      "plazas": "2 puestos",
+      "sistema": "concurso de méritos",
+      "plazo": "quince días hábiles a contar desde la fecha de entrada en vigor de la convocatoria",
+      "puestos": [
+        {
+          "codigo": "95993",
+          "denominacion": "Tecnico de apoyo",
+          "unidad": "Consejeria Presidencia, Justicia y Administración Local Viceconsejeria Presidencia y Administración Local Direccion General Reequilibrio Territorial Subdireccion General Asistencia a Municipios División Asistencia y Planificación a Municipios",
+          "grupo": "A/B (equivale a A1/A2)",
+          "nivel_cd": "25",
+          "especifico": "17.075,52 €",
+          "procedencia": "COMUNIDAD DE MADRID",
+          "cuerpos": [
+            "Técnicos Superiores de Administración General (Admon G)",
+            "Técnicos de Gestión de Administración General (Admon G)"
+          ],
+          "localidad": "Madrid",
+          "jornada": "MAÑANA",
+          "perfil": ""
+        },
+        {
+          "codigo": "95994",
+          "denominacion": "Técnico de apoyo",
+          "unidad": "Consejeria Presidencia, Justicia y Administración Local Viceconsejeria Presidencia y Administración Local Direccion General Reequilibrio Territorial División de Coordinación Estratégica Area de Desarrollo Socioeconómico Local",
+          "grupo": "A/B (equivale a A1/A2)",
+          "nivel_cd": "25",
+          "especifico": "17.075,52 €",
+          "procedencia": "COMUNIDAD DE MADRID",
+          "cuerpos": [
+            "Técnicos Superiores de Administración General (Admon G)",
+            "Técnicos de Gestión de Administración General (Admon G)"
+          ],
+          "localidad": "Madrid",
+          "jornada": "MAÑANA",
+          "perfil": ""
+        }
+      ]
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/03/BOCM-20261203-1.PDF"
+  },
+  {
+    "cve": "BOCM-20261203-2",
+    "seccion": "I. COMUNIDAD DE MADRID",
+    "subseccion": "B) Autoridades y Personal",
+    "organismo": "CONSEJERÍA DE ECONOMÍA, HACIENDA Y EMPLEO",
+    "suborganismo": "",
+    "tipo": "Puesto libre designación",
+    "texto": "Orden de 24 de noviembre de 2026, de la Consejera de Economía, Hacienda y Empleo, por la que se aprueba convocatoria pública para la provisión de varios puestos de trabajo vacantes en la Consejería de Economía, Hacienda y Empleo, por el procedimiento de Libre Designación",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "ver cada puesto",
+      "grupo": "A/B (equivale a A1/A2)",
+      "nivel_educativo": "",
+      "nivel": "Nivel CD 26",
+      "plazas": "2 puestos",
+      "sistema": "libre designación",
+      "plazo": "quince días hábiles a contar desde la fecha de entrada en vigor de esta convocatoria",
+      "puestos": [
+        {
+          "codigo": "38869",
+          "denominacion": "Serv. gestion de programas i",
+          "unidad": "Consejeria Economía, Hacienda y Empleo Viceconsejeria Economía y Empleo Direccion General Formación Subdireccion General Evaluación, Seguimiento y Control de la Formación Area de Seguimiento y Control de Calidad Servicio Gestión de Programas I",
+          "grupo": "A/B (equivale a A1/A2)",
+          "nivel_cd": "26",
+          "especifico": "29.304,60 €",
+          "procedencia": "COMUNIDAD DE MADRID",
+          "cuerpos": [
+            "Técnicos Superiores Especialistas Superior de Empleo (Admon E)",
+            "Técnicos y Diplomados Especialistas Gestión de Empleo (Admon E)"
+          ],
+          "localidad": "Madrid",
+          "jornada": "MAÑ.Y 2 TARDES",
+          "perfil": "Experiencia en la gestión y coordinación en el seguimiento de las distintas programaciones en el · Ámbito de la formación para el empleo. · Experiencia en coordinación de equipos de trabajo y coordinación con otros departamentos · Intervinientes en las diferentes fases de las ayudas públicas. · Experiencia en la elaboración de informes técnicos y en el seguimiento y control de acciones · Formativas relacionadas con la formación para el empleo. · Experiencia en la explotación de datos y en el manejo y la explotación de sistemas de · Información."
+        },
+        {
+          "codigo": "38900",
+          "denominacion": "Serv. gestion de programas ii",
+          "unidad": "Consejeria Economía, Hacienda y Empleo Viceconsejeria Economía y Empleo Direccion General Formación Subdireccion General Evaluación, Seguimiento y Control de la Formación Area de Seguimiento y Control de Calidad Servicio de Gestión de Programas Ii",
+          "grupo": "A/B (equivale a A1/A2)",
+          "nivel_cd": "26",
+          "especifico": "29.304,60 €",
+          "procedencia": "COMUNIDAD DE MADRID",
+          "cuerpos": [
+            "Técnicos Superiores Especialistas Superior de Empleo (Admon E)",
+            "Técnicos y Diplomados Especialistas Gestión de Empleo (Admon E)"
+          ],
+          "localidad": "Madrid",
+          "jornada": "MAÑ.Y 2 TARDES",
+          "perfil": "Experiencia en la gestión y coordinación en el seguimiento de las distintas programaciones en el · Ámbito de la formación para el empleo. · Experiencia en coordinación de equipos de trabajo y coordinación con otros departamentos · Intervinientes en las diferentes fases de las ayudas públicas. · Experiencia en la elaboración de informes técnicos y en el seguimiento y control de acciones · Formativas relacionadas con la formación para el empleo. · Experiencia en la explotación de datos y en el manejo y la explotación de sistemas de · Información."
+        }
+      ]
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/03/BOCM-20261203-2.PDF"
+  },
+  {
+    "cve": "BOCM-20261203-3",
+    "seccion": "I. COMUNIDAD DE MADRID",
+    "subseccion": "B) Autoridades y Personal",
+    "organismo": "CONSEJERÍA DE ECONOMÍA, HACIENDA Y EMPLEO",
+    "suborganismo": "",
+    "tipo": "Puesto libre designación",
+    "texto": "Orden de 25 de noviembre de 2026, de la Consejera de Economía, Hacienda y Empleo por la que se aprueba convocatoria pública para la provisión de un puesto de trabajo vacante en la Consejería de Economía, Hacienda y Empleo por el procedimiento de Libre Designación",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "ver cada puesto",
+      "grupo": "A/B (equivale a A1/A2)",
+      "nivel_educativo": "",
+      "nivel": "Nivel CD 26",
+      "plazas": "1 puesto",
+      "sistema": "libre designación",
+      "plazo": "quince días hábiles a contar desde la fecha de entrada en vigor de esta convocatoria",
+      "puestos": [
+        {
+          "codigo": "5053",
+          "denominacion": "Serv. actuacion juridica i",
+          "unidad": "Consejeria Economía, Hacienda y Empleo Viceconsejeria Hacienda y Función Pública Direccion General Política Financiera y Tesorería División de Actuacion Juridica Area de Actuacion Juridica I Servicio de Actuación Jurídica I",
+          "grupo": "A/B (equivale a A1/A2)",
+          "nivel_cd": "26",
+          "especifico": "29.304,60 €",
+          "procedencia": "COMUNIDAD DE MADRID",
+          "cuerpos": [
+            "Técnicos de Gestión de Administración General (Admon G)",
+            "Superior de Gestión (Admon G)"
+          ],
+          "localidad": "Madrid",
+          "jornada": "MAÑ.Y 2 TARDES",
+          "perfil": "Experiencia en el análisis y elaboración de proyectos normativos, e informes jurídicos. · Conocimiento y manejo de la aplicación nexus. · Experiencia en la tramitación de mandamientos de pago e ingresos. · Licenciatura en derecho."
+        }
+      ]
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/03/BOCM-20261203-3.PDF"
+  },
+  {
+    "cve": "BOCM-20261203-5",
+    "seccion": "I. COMUNIDAD DE MADRID",
+    "subseccion": "B) Autoridades y Personal",
+    "organismo": "CONSEJERÍA DE ECONOMÍA, HACIENDA Y EMPLEO",
+    "suborganismo": "",
+    "tipo": "Concurso de méritos",
+    "texto": "Orden de 25 de noviembre de 2026, de la Consejera de Economía, Hacienda y Empleo, por la que se aprueba convocatoria pública para la provisión de varios puestos de trabajo vacantes en la Consejería de Economía, Hacienda y Empleo por el procedimiento de Concurso de Méritos",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "ver cada puesto",
+      "grupo": "C/D (equivale a C1/C2)",
+      "nivel_educativo": "",
+      "nivel": "Nivel CD 18",
+      "plazas": "11 puestos",
+      "sistema": "concurso de méritos",
+      "plazo": "quince días hábiles a contar desde la fecha de entrada en vigor de la convocatoria",
+      "puestos": [
+        {
+          "codigo": "38935",
+          "denominacion": "Neg. apoyo administrativo",
+          "unidad": "Consejeria Economía, Hacienda y Empleo Viceconsejeria Economía y Empleo Direccion General Formación Subdireccion General Planificación y Gestión de la Formación Area de Formacion e Insercion Profesional Negociado Apoyo Administrativo",
+          "grupo": "C/D (equivale a C1/C2)",
+          "nivel_cd": "18",
+          "especifico": "9.016,56 €",
+          "procedencia": "COMUNIDAD DE MADRID",
+          "cuerpos": [
+            "Administrativos de Administración General (Admon G)",
+            "Auxiliares de Administración General (Admon G)"
+          ],
+          "localidad": "Madrid",
+          "jornada": "MAÑANA",
+          "perfil": ""
+        },
+        {
+          "codigo": "46390",
+          "denominacion": "Neg. apoyo administrativo vi",
+          "unidad": "Consejeria Economía, Hacienda y Empleo Viceconsejeria Economía y Empleo Direccion General Formación Subdireccion General Cualificación y Acreditación Profesional Area de Certificacion y Acreditacion de Competencias Servicio de Certificación y Acreditación Profesional Negociado Apoyo Administrativo Vi",
+          "grupo": "C/D (equivale a C1/C2)",
+          "nivel_cd": "18",
+          "especifico": "9.016,56 €",
+          "procedencia": "COMUNIDAD DE MADRID",
+          "cuerpos": [
+            "Administrativos de Administración General (Admon G)",
+            "Auxiliares de Administración General (Admon G)"
+          ],
+          "localidad": "Madrid",
+          "jornada": "MAÑANA",
+          "perfil": ""
+        },
+        {
+          "codigo": "71962",
+          "denominacion": "Neg. apoyo administrativo ii",
+          "unidad": "Consejeria Economía, Hacienda y Empleo Viceconsejeria Economía y Empleo Direccion General Formación Subdireccion General Cualificación y Acreditación Profesional Area de Certificacion y Acreditacion de Competencias Servicio de Certificación y Acreditación Profesional Negociado Apoyo Administrativo Ii",
+          "grupo": "C/D (equivale a C1/C2)",
+          "nivel_cd": "18",
+          "especifico": "9.016,56 €",
+          "procedencia": "COMUNIDAD DE MADRID",
+          "cuerpos": [
+            "Administrativos de Administración General (Admon G)",
+            "Auxiliares de Administración General (Admon G)"
+          ],
+          "localidad": "Madrid",
+          "jornada": "MAÑANA",
+          "perfil": ""
+        },
+        {
+          "codigo": "71963",
+          "denominacion": "Neg. apoyo administrativo ii",
+          "unidad": "Consejeria Economía, Hacienda y Empleo Viceconsejeria Economía y Empleo Direccion General Formación Subdireccion General Cualificación y Acreditación Profesional Area de Cualificacion Profesional y Evaluacion de Competencias Servicio de Cualificación y Evaluación de las Competencias Negociado Apoyo Administrativo Ii",
+          "grupo": "C/D (equivale a C1/C2)",
+          "nivel_cd": "18",
+          "especifico": "9.016,56 €",
+          "procedencia": "COMUNIDAD DE MADRID",
+          "cuerpos": [
+            "Administrativos de Administración General (Admon G)",
+            "Auxiliares de Administración General (Admon G)"
+          ],
+          "localidad": "Madrid",
+          "jornada": "MAÑANA",
+          "perfil": ""
+        },
+        {
+          "codigo": "71964",
+          "denominacion": "Neg. apoyo administrativo i",
+          "unidad": "Consejeria Economía, Hacienda y Empleo Viceconsejeria Economía y Empleo Direccion General Formación Subdireccion General Cualificación y Acreditación Profesional Area de Certificacion y Acreditacion de Competencias Servicio de Certificación y Acreditación Profesional Negociado Apoyo Administrativo I",
+          "grupo": "C/D (equivale a C1/C2)",
+          "nivel_cd": "18",
+          "especifico": "9.016,56 €",
+          "procedencia": "COMUNIDAD DE MADRID",
+          "cuerpos": [
+            "Administrativos de Administración General (Admon G)",
+            "Auxiliares de Administración General (Admon G)"
+          ],
+          "localidad": "Madrid",
+          "jornada": "MAÑANA",
+          "perfil": ""
+        },
+        {
+          "codigo": "71965",
+          "denominacion": "Neg. apoyo administrativo v",
+          "unidad": "Consejeria Economía, Hacienda y Empleo Viceconsejeria Economía y Empleo Direccion General Formación Subdireccion General Cualificación y Acreditación Profesional Area de Certificacion y Acreditacion de Competencias Servicio de Certificación y Acreditación Profesional Negociado Apoyo Administrativo V",
+          "grupo": "C/D (equivale a C1/C2)",
+          "nivel_cd": "18",
+          "especifico": "9.016,56 €",
+          "procedencia": "COMUNIDAD DE MADRID",
+          "cuerpos": [
+            "Administrativos de Administración General (Admon G)",
+            "Auxiliares de Administración General (Admon G)"
+          ],
+          "localidad": "Madrid",
+          "jornada": "MAÑANA",
+          "perfil": ""
+        },
+        {
+          "codigo": "71966",
+          "denominacion": "Neg. apoyo administrativo iii",
+          "unidad": "Consejeria Economía, Hacienda y Empleo Viceconsejeria Economía y Empleo Direccion General Formación Subdireccion General Cualificación y Acreditación Profesional Area de Certificacion y Acreditacion de Competencias Servicio de Certificación y Acreditación Profesional Negociado Apoyo Administrativo Iii",
+          "grupo": "C/D (equivale a C1/C2)",
+          "nivel_cd": "18",
+          "especifico": "9.016,56 €",
+          "procedencia": "COMUNIDAD DE MADRID",
+          "cuerpos": [
+            "Administrativos de Administración General (Admon G)",
+            "Auxiliares de Administración General (Admon G)"
+          ],
+          "localidad": "Madrid",
+          "jornada": "MAÑANA",
+          "perfil": ""
+        },
+        {
+          "codigo": "71967",
+          "denominacion": "Neg. apoyo administrativo iv",
+          "unidad": "Consejeria Economía, Hacienda y Empleo Viceconsejeria Economía y Empleo Direccion General Formación Subdireccion General Cualificación y Acreditación Profesional Area de Certificacion y Acreditacion de Competencias Servicio de Certificación y Acreditación Profesional Negociado Apoyo Administrativo Iv",
+          "grupo": "C/D (equivale a C1/C2)",
+          "nivel_cd": "18",
+          "especifico": "9.016,56 €",
+          "procedencia": "COMUNIDAD DE MADRID",
+          "cuerpos": [
+            "Administrativos de Administración General (Admon G)",
+            "Auxiliares de Administración General (Admon G)"
+          ],
+          "localidad": "Madrid",
+          "jornada": "MAÑANA",
+          "perfil": ""
+        },
+        {
+          "codigo": "71997",
+          "denominacion": "Neg. apoyo administrativo iii",
+          "unidad": "Consejeria Economía, Hacienda y Empleo Viceconsejeria Economía y Empleo Direccion General Formación Subdireccion General Cualificación y Acreditación Profesional Area de Cualificacion Profesional y Evaluacion de Competencias Servicio de Cualificación y Evaluación de las Competencias Negociado Apoyo Administrativo Iii",
+          "grupo": "C/D (equivale a C1/C2)",
+          "nivel_cd": "18",
+          "especifico": "9.016,56 €",
+          "procedencia": "COMUNIDAD DE MADRID",
+          "cuerpos": [
+            "Administrativos de Administración General (Admon G)",
+            "Auxiliares de Administración General (Admon G)"
+          ],
+          "localidad": "Madrid",
+          "jornada": "MAÑANA",
+          "perfil": ""
+        },
+        {
+          "codigo": "72001",
+          "denominacion": "Neg. apoyo administrativo iv",
+          "unidad": "Consejeria Economía, Hacienda y Empleo Viceconsejeria Economía y Empleo Direccion General Formación Subdireccion General Cualificación y Acreditación Profesional Area de Cualificacion Profesional y Evaluacion de Competencias Servicio de Cualificación y Evaluación de las Competencias Negociado Apoyo Administrativo Iv",
+          "grupo": "C/D (equivale a C1/C2)",
+          "nivel_cd": "18",
+          "especifico": "9.016,56 €",
+          "procedencia": "COMUNIDAD DE MADRID",
+          "cuerpos": [
+            "Administrativos de Administración General (Admon G)",
+            "Auxiliares de Administración General (Admon G)"
+          ],
+          "localidad": "Madrid",
+          "jornada": "MAÑANA",
+          "perfil": ""
+        },
+        {
+          "codigo": "72005",
+          "denominacion": "Neg. apoyo administrativo v",
+          "unidad": "Consejeria Economía, Hacienda y Empleo Viceconsejeria Economía y Empleo Direccion General Formación Subdireccion General Cualificación y Acreditación Profesional Area de Cualificacion Profesional y Evaluacion de Competencias Servicio de Cualificación y Evaluación de las Competencias Negociado Apoyo Administrativo V",
+          "grupo": "C/D (equivale a C1/C2)",
+          "nivel_cd": "18",
+          "especifico": "9.016,56 €",
+          "procedencia": "COMUNIDAD DE MADRID",
+          "cuerpos": [
+            "Administrativos de Administración General (Admon G)",
+            "Auxiliares de Administración General (Admon G)"
+          ],
+          "localidad": "Madrid",
+          "jornada": "MAÑANA",
+          "perfil": ""
+        }
+      ]
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/03/BOCM-20261203-5.PDF"
+  },
+  {
+    "cve": "BOCM-20261203-8",
+    "seccion": "I. COMUNIDAD DE MADRID",
+    "subseccion": "B) Autoridades y Personal",
+    "organismo": "CONSEJERÍA DE DIGITALIZACIÓN",
+    "suborganismo": "",
+    "tipo": "Puesto libre designación",
+    "texto": "Orden de 25 de noviembre de 2026, de la Consejería de Digitalización, por la que se aprueba convocatoria pública para la provisión de un puesto de trabajo vacante en dicha Consejería, por el procedimiento de Libre Designación",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "ver cada puesto",
+      "grupo": "A/B (equivale a A1/A2)",
+      "nivel_educativo": "",
+      "nivel": "Nivel CD 26",
+      "plazas": "1 puesto",
+      "sistema": "libre designación",
+      "plazo": "quince días hábiles a contar desde la fecha de entrada en vigor de esta convocatoria",
+      "puestos": [
+        {
+          "codigo": "82408",
+          "denominacion": "Serv. proyectos de administracion digital",
+          "unidad": "Consejeria Digitalización Viceconsejeria Digitalización Direccion General Estrategia Digital Subdireccion General Administración Electrónica Area Administración Electrónica Servicio Proyectos de Administración Digital",
+          "grupo": "A/B (equivale a A1/A2)",
+          "nivel_cd": "26",
+          "especifico": "29.304,60 €",
+          "procedencia": "COMUNIDAD DE MADRID",
+          "cuerpos": [
+            "Técnicos Superiores de Administración General (Admon G)",
+            "Técnicos de Gestión de Administración General (Admon G)",
+            "Superior de Gestión (Admon G)"
+          ],
+          "localidad": "Madrid",
+          "jornada": "MAÑ Y 2 TARDES",
+          "perfil": "Experiencia en el uso de los servicios comunes de tramitación digital de la comunidad de madrid · Conocimientos en materia de digitalización y transformación digital · Experiencia en la tramitación de procedimientos administrativos"
+        }
+      ]
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/03/BOCM-20261203-8.PDF"
+  },
+  {
+    "cve": "BOCM-20261203-10",
+    "seccion": "I. COMUNIDAD DE MADRID",
+    "subseccion": "B) Autoridades y Personal",
+    "organismo": "CONSEJERÍA DE VIVIENDA, TRANSPORTES E INFRAESTRUCTURAS",
+    "suborganismo": "Regulares de Madrid",
+    "tipo": "Puesto libre designación",
+    "texto": "Resolución de 26 de noviembre de 2026, del Director Gerente del O. A. Consorcio Regional de Transportes Públicos Regulares de Madrid, por la que se aprueba convocatoria pública para la provisión de un puesto de trabajo vacante en dicho Organismo, por el procedimiento de Libre Designación",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "ver cada puesto",
+      "grupo": "C/D (equivale a C1/C2)",
+      "nivel_educativo": "",
+      "nivel": "Nivel CD 18",
+      "plazas": "1 puesto",
+      "sistema": "libre designación",
+      "plazo": "quince días hábiles a contar desde la fecha de entrada en vigor de esta convocatoria",
+      "puestos": [
+        {
+          "codigo": "3288",
+          "denominacion": "Secretaria/o de direccion",
+          "unidad": "Organismo Autonomo Consorcio Regional de Transportes Públicos Regulares de Madrid",
+          "grupo": "C/D (equivale a C1/C2)",
+          "nivel_cd": "18",
+          "especifico": "13.295,16 €",
+          "procedencia": "C. MADRID/ADMON. ESTADO/CCAA",
+          "cuerpos": [
+            "Administrativos de Administración General (Admon G)",
+            "Auxiliares de Administración General (Admon G)"
+          ],
+          "localidad": "Madrid",
+          "jornada": "P.E.D.Y 2 TARD",
+          "perfil": "Experiencia en la gestión, registro, distribución, archivo y seguimiento de documentación · Administrativa y correspondencia, incluida la utilización de registros electrónicos y bandejas · Corporativas. · Experiencia en la tramitación administrativa y económico-presupuestaria de expedientes de · Gasto, incluida la elaboración y gestión de documentos contables a través de nexus. · Experiencia en el manejo del paquete ofimático básico de la comunidad de madrid (excel, word, · Outlook, teams). · Experiencia en el manejo de las aplicaciones informáticas de la comunidad de madrid (e-reg, · Portafirmas, note, orve, sedo, fiva, ases, ptel y nexus)."
+        }
+      ]
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/03/BOCM-20261203-10.PDF"
+  },
+  {
+    "cve": "BOCM-20261203-11",
+    "seccion": "I. COMUNIDAD DE MADRID",
+    "subseccion": "B) Autoridades y Personal",
+    "organismo": "CONSEJERÍA DE SANIDAD",
+    "suborganismo": "",
+    "tipo": "Puesto interino",
+    "texto": "Orden 1894/2026, de 23 de noviembre, de la Consejería de Sanidad, por la que se convoca, para su cobertura interina, un puesto de trabajo vacante en dicha Consejería y se prevé la constitución de lista de espera",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "ver cada puesto",
+      "grupo": "A (equivale a A1)",
+      "nivel_educativo": "",
+      "nivel": "Nivel CD 25",
+      "plazas": "1 puesto",
+      "sistema": "interinidad",
+      "plazo": "cinco días hábiles",
+      "puestos": [
+        {
+          "codigo": "85342",
+          "denominacion": "Tecnico superior de salud publica",
+          "unidad": "Consejeria Sanidad Viceconsejeria Sanidad Direccion General Salud Pública Subdireccion General Seguridad Alimentaria y Sanidad Ambiental Area de Control Oficial de los Establecimientos Alimentarios",
+          "grupo": "A (equivale a A1)",
+          "nivel_cd": "25",
+          "especifico": "16.623,96 €",
+          "procedencia": "COMUNIDAD DE MADRID",
+          "cuerpos": [
+            "Técnicos Superiores de Salud Pública Tec. de Alimentos (Admon E)"
+          ],
+          "localidad": "Madrid",
+          "jornada": "MAÑANA",
+          "perfil": ""
+        }
+      ]
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/03/BOCM-20261203-11.PDF"
+  },
+  {
+    "cve": "BOCM-20261203-14",
+    "seccion": "I. COMUNIDAD DE MADRID",
+    "subseccion": "B) Autoridades y Personal",
+    "organismo": "UNIVERSIDAD AUTÓNOMA DE MADRID",
+    "suborganismo": "",
+    "tipo": "Convocatoria puestos",
+    "texto": "Resolución de 26 de noviembre de 2026, de la Universidad Autónoma de Madrid, por la que se convocan plazas de Profesor Permanente Laboral",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "No consta en el texto",
+      "grupo": "No consta en el texto",
+      "nivel_educativo": "",
+      "nivel": "No consta en el texto",
+      "plazas": "1",
+      "sistema": "No consta en el texto",
+      "plazo": "No consta en el texto"
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/03/BOCM-20261203-14.PDF"
+  },
+  {
+    "cve": "BOCM-20261203-53",
+    "seccion": "III. ADMINISTRACIÓN LOCAL",
+    "subseccion": "",
+    "organismo": "Ayuntamiento de Alcobendas",
+    "suborganismo": "",
+    "tipo": "Ofertas de empleo. Proceso selectivo",
+    "texto": "Alcobendas. Ofertas de empleo. Proceso selectivo",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "Escala de Administración Especial; Subescala Técnica; Clase Técnica Superior",
+      "grupo": "A1",
+      "nivel_educativo": "",
+      "nivel": "No consta en el texto",
+      "plazas": "1",
+      "sistema": "oposición",
+      "plazo": "No consta en el texto"
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/03/BOCM-20261203-53.PDF"
+  },
+  {
+    "cve": "BOCM-20261203-67",
+    "seccion": "III. ADMINISTRACIÓN LOCAL",
+    "subseccion": "",
+    "organismo": "Ayuntamiento de San Fernando de Henares",
+    "suborganismo": "",
+    "tipo": "Ofertas de empleo. Proceso selectivo",
+    "texto": "San Fernando de Henares. Ofertas de empleo. Proceso selectivo",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "No consta en el texto",
+      "grupo": "C1",
+      "nivel_educativo": "",
+      "nivel": "No consta en el texto",
+      "plazas": "1",
+      "sistema": "concurso-oposición",
+      "plazo": "veinte días Hábiles contados a partir del siguiente al de la fecha de publicación de la convocatoria en el “Boletín Oficial del Estado”"
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/03/BOCM-20261203-67.PDF"
+  },
+  {
+    "cve": "BOCM-20261203-68",
+    "seccion": "III. ADMINISTRACIÓN LOCAL",
+    "subseccion": "",
+    "organismo": "Ayuntamiento de San Sebastián de los Reyes",
+    "suborganismo": "",
+    "tipo": "Ofertas de empleo. Proceso selectivo",
+    "texto": "San Sebastián de los Reyes. Ofertas de empleo. Proceso selectivo",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "No consta en el texto",
+      "grupo": "A1",
+      "nivel_educativo": "",
+      "nivel": "No consta en el texto",
+      "plazas": "2",
+      "sistema": "oposición",
+      "plazo": "No consta en el texto"
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/03/BOCM-20261203-68.PDF"
+  },
+  {
+    "cve": "BOCM-20261203-73",
+    "seccion": "III. ADMINISTRACIÓN LOCAL",
+    "subseccion": "",
+    "organismo": "Ayuntamiento de Torrelaguna",
+    "suborganismo": "",
+    "tipo": "Ofertas de empleo. Proceso selectivo",
+    "texto": "Torrelaguna. Ofertas de empleo. Proceso selectivo",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "categoría de Auxiliar Administrativo",
+      "grupo": "C2",
+      "nivel_educativo": "",
+      "nivel": "Nivel 2",
+      "plazas": "No consta en el texto",
+      "sistema": "bolsa de empleo",
+      "plazo": "veinte días hábiles contados a partir del día siguiente al de la publicación del anuncio de la convocatoria en el BOLETÍN OFICIAL DE LA COMUNIDAD DE MADRID"
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/03/BOCM-20261203-73.PDF"
+  },
+  {
+    "cve": "BOCM-20261203-74",
+    "seccion": "III. ADMINISTRACIÓN LOCAL",
+    "subseccion": "",
+    "organismo": "Ayuntamiento de Torrelaguna",
+    "suborganismo": "",
+    "tipo": "Ofertas de empleo. Proceso selectivo",
+    "texto": "Torrelaguna. Ofertas de empleo. Proceso selectivo",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "Escala de Administración General; Subescala Auxiliar; Subescala Auxiliar de Administración General",
+      "grupo": "C2",
+      "nivel_educativo": "",
+      "nivel": "No consta en el texto",
+      "plazas": "No consta en el texto",
+      "sistema": "bolsa de empleo, interinidad",
+      "plazo": "veinte días hábiles contados a partir del día siguiente al de la publicación en el BOLETÍN OFICIAL DE LA COMUNIDAD DE MADRID"
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/03/BOCM-20261203-74.PDF"
+  },
+  {
+    "cve": "BOCM-20261203-75",
+    "seccion": "III. ADMINISTRACIÓN LOCAL",
+    "subseccion": "",
+    "organismo": "Ayuntamiento de Torrelaguna",
+    "suborganismo": "",
+    "tipo": "Ofertas de empleo. Proceso selectivo",
+    "texto": "Torrelaguna. Ofertas de empleo. Proceso selectivo",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "categoría de Administrativo",
+      "grupo": "C1",
+      "nivel_educativo": "",
+      "nivel": "Nivel 3",
+      "plazas": "No consta en el texto",
+      "sistema": "bolsa de empleo",
+      "plazo": "veinte días hábiles contados a partir del día siguiente al de la publicación del anuncio de la convocatoria en el BOLE- TÍN OFICIAL DE LA COMUNIDAD DE MADRID"
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/03/BOCM-20261203-75.PDF"
+  },
+  {
+    "cve": "BOCM-20261203-76",
+    "seccion": "III. ADMINISTRACIÓN LOCAL",
+    "subseccion": "",
+    "organismo": "Ayuntamiento de Torrelaguna",
+    "suborganismo": "",
+    "tipo": "Ofertas de empleo. Proceso selectivo",
+    "texto": "Torrelaguna. Ofertas de empleo. Proceso selectivo",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "categoría de Técnico de Gestión",
+      "grupo": "A2",
+      "nivel_educativo": "",
+      "nivel": "Nivel 2",
+      "plazas": "No consta en el texto",
+      "sistema": "bolsa de empleo",
+      "plazo": "veinte días hábiles contados a partir del día siguiente al de la publicación del anuncio de la convocatoria en el BOLETÍN OFICIAL DE LA COMUNIDAD DE MADRID"
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/03/BOCM-20261203-76.PDF"
+  },
+  {
+    "cve": "BOCM-20261203-78",
+    "seccion": "III. ADMINISTRACIÓN LOCAL",
+    "subseccion": "",
+    "organismo": "Ayuntamiento de Villalbilla",
+    "suborganismo": "",
+    "tipo": "Ofertas de empleo. Proceso selectivo",
+    "texto": "Villalbilla. Ofertas de empleo. Proceso selectivo",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "No consta en el texto",
+      "grupo": "A2",
+      "nivel_educativo": "",
+      "nivel": "No consta en el texto",
+      "plazas": "1",
+      "sistema": "oposición",
+      "plazo": "No consta en el texto"
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/03/BOCM-20261203-78.PDF"
+  },
+  {
+    "cve": "BOCM-20261203-79",
+    "seccion": "III. ADMINISTRACIÓN LOCAL",
+    "subseccion": "",
+    "organismo": "Ayuntamiento de Villanueva de la Cañada",
+    "suborganismo": "",
+    "tipo": "Ofertas de empleo. Oferta empleo público",
+    "texto": "Villanueva de la Cañada. Ofertas de empleo. Oferta empleo público",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "No consta en el texto",
+      "grupo": "No consta en el texto",
+      "nivel_educativo": "",
+      "nivel": "No consta en el texto",
+      "plazas": "No consta en el texto",
+      "sistema": "No consta en el texto",
+      "plazo": "No consta en el texto"
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/03/BOCM-20261203-79.PDF"
+  }
+]
