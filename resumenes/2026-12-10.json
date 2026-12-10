@@ -1,0 +1,317 @@
+[
+  {
+    "cve": "BOCM-20261210-1",
+    "seccion": "I. COMUNIDAD DE MADRID",
+    "subseccion": "B) Autoridades y Personal",
+    "organismo": "CONSEJERÍA DE PRESIDENCIA, JUSTICIA Y ADMINISTRACIÓN LOCAL",
+    "suborganismo": "",
+    "tipo": "Puesto libre designación",
+    "texto": "Orden de 30 de noviembre de 2026, del Consejero de Presidencia, Justicia y Administración Local, por la que se aprueba convocatoria pública para la provisión de varios puestos de trabajo vacantes en la Consejería de Presidencia, Justicia y Administración Local, por el procedimiento de Libre Designación",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "ver cada puesto",
+      "grupo": "A (equivale a A1), A/B (equivale a A1/A2)",
+      "nivel_educativo": "",
+      "nivel": "Nivel CD 28, Nivel CD 26, Nivel CD 29",
+      "plazas": "3 puestos",
+      "sistema": "libre designación",
+      "plazo": "quince días hábiles a contar desde la fecha de entrada en vigor de esta convocatoria",
+      "puestos": [
+        {
+          "codigo": "22264",
+          "denominacion": "Tecnico de apoyo de supervision de proyectos",
+          "unidad": "Consejeria Presidencia, Justicia y Administración Local Viceconsejeria Presidencia y Administración Local Direccion General Inversiones y Desarrollo Local Subdireccion General Infraestructuras y Equipamientos Area Supervisión de Proyectos",
+          "grupo": "A (equivale a A1)",
+          "nivel_cd": "28",
+          "especifico": "31.585,68 €",
+          "procedencia": "COMUNIDAD DE",
+          "cuerpos": [
+            "Madrid/admon.estado/admon.local Vinculado a Cualquier Cuerpo O Escala"
+          ],
+          "localidad": "Madrid",
+          "jornada": "MAÑANA Y DOS TA",
+          "perfil": "Redacción y ejecución de proyectos regulados por la ley de contratos de las administraciones · Públicas · Elaboración de informes técnicos de supervisión de proyectos. verificación del cumplimiento de · Normativa asociada a diferentes tipos de proyectos (cte, código estructural, instrucciones de · Carreteras, rbte,accesibilidad, etc.). · Conocimientos de legislación de contratos del sector público, de régimen · Local, urbanística y de suelo, medio ambiente, carreteras, dominio público hidráulico, etc. · Elaboración de pliegos técnicos, directrices y/o instrucciones relativas al contenido de los · Proyectos · Organización y coordinación de equipos de trabajo."
+        },
+        {
+          "codigo": "62624",
+          "denominacion": "Serv. edificacion ii",
+          "unidad": "Consejeria Presidencia, Justicia y Administración Local Viceconsejeria Presidencia y Administración Local Direccion General Inversiones y Desarrollo Local Subdireccion General Infraestructuras y Equipamientos Area de Edificacion Servicio Edificación Ii",
+          "grupo": "A/B (equivale a A1/A2)",
+          "nivel_cd": "26",
+          "especifico": "29.304,60 €",
+          "procedencia": "COMUNIDAD DE",
+          "cuerpos": [
+            "Madrid/admon.estado/ccaa/admon.loca Lvinculado a Cualquier Cuerpo O Escala"
+          ],
+          "localidad": "Madrid",
+          "jornada": "MAÑANA Y DOS TA",
+          "perfil": "Elaboración de informes, requerimientos, etc. en actuaciones pir"
+        },
+        {
+          "codigo": "64734",
+          "denominacion": "Jefe de area de cooperacion con el estado y emigracion",
+          "unidad": "Consejeria Presidencia, Justicia y Administración Local Viceconsejeria Presidencia y Administración Local Direccion General Cooperacion Con el Estado y la Union Europea Subdireccion General Cooperación Con el Estado, la Unión Europea y de la Acción Exterior Area de Cooperación Con el Estado y Emigración",
+          "grupo": "A (equivale a A1)",
+          "nivel_cd": "29",
+          "especifico": "42.716,04 €",
+          "procedencia": "COMUNIDAD DE MADRID",
+          "cuerpos": [
+            "Técnicos Superiores de Administración General (Admon G)",
+            "Superior de Gestión (Admon G)"
+          ],
+          "localidad": "Madrid",
+          "jornada": "MAÑANA Y DOS TA",
+          "perfil": "Experiencia en relaciones con instituciones de la age. · Experiencia en elaboración de informes técnicos, de idoneidad y de valoración. · Experiencia en control procedimental y régimen jurídico. · Experiencia en recursos administrativos · Experiencia en organización y coordinación de equipos de trabajo."
+        }
+      ]
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/10/BOCM-20261210-1.PDF"
+  },
+  {
+    "cve": "BOCM-20261210-10",
+    "seccion": "I. COMUNIDAD DE MADRID",
+    "subseccion": "B) Autoridades y Personal",
+    "organismo": "CONSEJERÍA DE SANIDAD",
+    "suborganismo": "",
+    "tipo": "Puesto interino",
+    "texto": "Orden 1947/2026, de 30 de noviembre, de la Consejería de Sanidad, por la que se convoca, para su cobertura interina, un puesto de trabajo vacante en dicha Consejería y se prevé la constitución de lista de espera",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "ver cada puesto",
+      "grupo": "A (equivale a A1)",
+      "nivel_educativo": "",
+      "nivel": "Nivel CD 24",
+      "plazas": "1 puesto",
+      "sistema": "interinidad",
+      "plazo": "cinco días hábiles",
+      "puestos": [
+        {
+          "codigo": "800013",
+          "denominacion": "Tecnico superior de salud publica",
+          "unidad": "Consejeria Sanidad Viceconsejeria Sanidad Direccion General Salud Pública Subdireccion General Prevención y Promoción de la Salud Area de Prevención Unidad Tecnica del Centro de Vacunación",
+          "grupo": "A (equivale a A1)",
+          "nivel_cd": "24",
+          "especifico": "16.623,96 €",
+          "procedencia": "COMUNIDAD DE MADRID",
+          "cuerpos": [
+            "Técnicos Superiores de Salud Pública Medicina y Cirugía (Admon E)"
+          ],
+          "localidad": "Madrid",
+          "jornada": "MAÑANA",
+          "perfil": ""
+        }
+      ]
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/10/BOCM-20261210-10.PDF"
+  },
+  {
+    "cve": "BOCM-20261210-12",
+    "seccion": "I. COMUNIDAD DE MADRID",
+    "subseccion": "B) Autoridades y Personal",
+    "organismo": "CONSEJERÍA DE FAMILIA, JUVENTUD Y ASUNTOS SOCIALES",
+    "suborganismo": "",
+    "tipo": "Puesto libre designación",
+    "texto": "Orden de 4 de diciembre de 2026, de la Consejera de Familia, Juventud y Asuntos Sociales, por la que se aprueba convocatoria pública para la provisión de un puesto de trabajo vacante en la Consejería de Familia, Juventud y Asuntos Sociales por el procedimiento de Libre Designación",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "ver cada puesto",
+      "grupo": "A/B (equivale a A1/A2)",
+      "nivel_educativo": "",
+      "nivel": "Nivel CD 26",
+      "plazas": "1 puesto",
+      "sistema": "libre designación",
+      "plazo": "quince días hábiles a contar desde la fecha de entrada en vigor de esta convocatoria",
+      "puestos": [
+        {
+          "codigo": "4588",
+          "denominacion": "Serv. programas de discapacidad",
+          "unidad": "Consejeria Familia, Juventud y Asuntos Sociales Viceconsejeria Familia, Juventud y Asuntos Sociales Direccion General Atencion a Personas Con Discapacidad Subdireccion General Atención a Personas Con Discapacidad y Con Enfermedad Mental Area Atención a Personas Con Discapacidad Servicio de Programas de Discapacidad",
+          "grupo": "A/B (equivale a A1/A2)",
+          "nivel_cd": "26",
+          "especifico": "29.304,60 €",
+          "procedencia": "COMUNIDAD DE MADRID",
+          "cuerpos": [
+            "Técnicos Superiores Especialistas (Admon E)",
+            "Técnicos de Gestión de Administración General (Admon G)",
+            "Técnicos y Diplomados Especialistas Gestión de Empleo (Admon E)",
+            "Técnicos y Diplomados Especialistas Asistentes Sociales (Admon E)"
+          ],
+          "localidad": "Madrid",
+          "jornada": "MAÑ.Y 2 TARDES",
+          "perfil": "Experiencia en el diseño, puesta en marcha y evaluación del funcionamiento de programas, · Centros y servicios sociales, educativos o inserción sociolaboral de colectivos vulnerables · Experiencia en la gestión y justificación de proyectos cofinanciados por fondos europeos. · Experiencia en la preparación e impulso de expedientes de contratación de servicios y convenios · De colaboración en materias propias de discapacidad. · Experiencia en la coordinación y organización de equipos de trabajo."
+        }
+      ]
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/10/BOCM-20261210-12.PDF"
+  },
+  {
+    "cve": "BOCM-20261210-14",
+    "seccion": "I. COMUNIDAD DE MADRID",
+    "subseccion": "B) Autoridades y Personal",
+    "organismo": "CONSEJERÍA DE CULTURA, TURISMO Y DEPORTE",
+    "suborganismo": "",
+    "tipo": "Puesto libre designación",
+    "texto": "Orden 2275/2026, de 27 de noviembre, de la Consejería de Cultura, Turismo y Deporte, por la que se aprueba convocatoria pública para la provisión de un puesto de trabajo vacante en dicha Consejería, por el procedimiento de Libre Designación",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "ver cada puesto",
+      "grupo": "A (equivale a A1)",
+      "nivel_educativo": "",
+      "nivel": "Nivel CD 28",
+      "plazas": "1 puesto",
+      "sistema": "libre designación",
+      "plazo": "quince días hábiles a contar desde la fecha de entrada en vigor de esta convocatoria",
+      "puestos": [
+        {
+          "codigo": "32485",
+          "denominacion": "Jefe de unidad tecnica de gestion de medicina deportiva",
+          "unidad": "Consejeria Cultura, Turismo y Deporte Viceconsejeria Cultura, Turismo y Deporte Direccion General Deportes Subdireccion General Programas Deportivos Unidad Tecnica Gestión de Medicina Deportiva",
+          "grupo": "A (equivale a A1)",
+          "nivel_cd": "28",
+          "especifico": "33.940,56 €",
+          "procedencia": "COMUNIDAD DE MADRID",
+          "cuerpos": [
+            "Superior de Inspección Sanitaria Médicos de Inspección Sanitaria (Admon E)",
+            "Técnicos Superiores de Salud Pública Medicina y Cirugía (Admon E)",
+            "Técnicos Superiores de Salud Pública Farmacia (Admon E)",
+            "Técnicos Superiores de Salud Pública Med. Prev. y S. Pub. (Admon E)"
+          ],
+          "localidad": "Madrid",
+          "jornada": "MAÑANA Y 2 TARD",
+          "perfil": "Conocimientos en medicina del deporte. · Conocimiento del funcionamiento de un centro sanitario. · Capacidad para supervisar protocolos asistenciales y calidad técnica de informes e historias · Clínicas. · Experiencia en implementación de actuaciones vinculadas con la oferta de servicios · Relacionados con la mejora de la salud. · Experiencia y/o en gestión de personal. · Experiencia en gestión y seguimiento de contratos."
+        }
+      ]
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/10/BOCM-20261210-14.PDF"
+  },
+  {
+    "cve": "BOCM-20261210-15",
+    "seccion": "I. COMUNIDAD DE MADRID",
+    "subseccion": "B) Autoridades y Personal",
+    "organismo": "UNIVERSIDAD AUTÓNOMA DE MADRID",
+    "suborganismo": "",
+    "tipo": "Concurso cuerpos docentes",
+    "texto": "Resolución de 30 de noviembre de 2026, de la Universidad Autónoma de Madrid, por la que se convoca concurso de acceso por el sistema de promoción interna a plazas del Cuerpo de Funcionarios Docentes Universitarios entre Acreditados: Catedrático y Catedrática de Universidad",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "Cuerpo de Funcionarios Docentes Universitarios entre Acreditados",
+      "grupo": "No consta en el texto",
+      "nivel_educativo": "",
+      "nivel": "No consta en el texto",
+      "plazas": "No consta en el texto",
+      "sistema": "promoción interna",
+      "plazo": "No consta en el texto"
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/10/BOCM-20261210-15.PDF"
+  },
+  {
+    "cve": "BOCM-20261210-51",
+    "seccion": "III. ADMINISTRACIÓN LOCAL",
+    "subseccion": "",
+    "organismo": "Ayuntamiento de Cabanillas de la Sierra",
+    "suborganismo": "",
+    "tipo": "Ofertas de empleo. Proceso selectivo",
+    "texto": "Cabanillas de la Sierra. Ofertas de empleo. Proceso selectivo",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "Escala de Administración Especial; Subescala Técnica",
+      "grupo": "A1",
+      "nivel_educativo": "",
+      "nivel": "No consta en el texto",
+      "plazas": "1",
+      "sistema": "oposición",
+      "plazo": "diez días hábiles desde el día siguiente a la publicación en el BOCM"
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/10/BOCM-20261210-51.PDF"
+  },
+  {
+    "cve": "BOCM-20261210-54",
+    "seccion": "III. ADMINISTRACIÓN LOCAL",
+    "subseccion": "",
+    "organismo": "Ayuntamiento de Ciempozuelos",
+    "suborganismo": "",
+    "tipo": "Ofertas de empleo. Oferta empleo público",
+    "texto": "Ciempozuelos. Ofertas de empleo. Oferta empleo público",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "No consta en el texto",
+      "grupo": "No consta en el texto",
+      "nivel_educativo": "",
+      "nivel": "No consta en el texto",
+      "plazas": "No consta en el texto",
+      "sistema": "promoción interna",
+      "plazo": "No consta en el texto"
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/10/BOCM-20261210-54.PDF"
+  },
+  {
+    "cve": "BOCM-20261210-59",
+    "seccion": "III. ADMINISTRACIÓN LOCAL",
+    "subseccion": "",
+    "organismo": "Ayuntamiento de Getafe",
+    "suborganismo": "",
+    "tipo": "Ofertas de empleo. Oferta empleo público",
+    "texto": "Getafe. Ofertas de empleo. Oferta empleo público",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "No consta en el texto",
+      "grupo": "No consta en el texto",
+      "nivel_educativo": "",
+      "nivel": "No consta en el texto",
+      "plazas": "5",
+      "sistema": "No consta en el texto",
+      "plazo": "No consta en el texto"
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/10/BOCM-20261210-59.PDF"
+  },
+  {
+    "cve": "BOCM-20261210-60",
+    "seccion": "III. ADMINISTRACIÓN LOCAL",
+    "subseccion": "",
+    "organismo": "Ayuntamiento de Moralzarzal",
+    "suborganismo": "",
+    "tipo": "Ofertas de empleo. Proceso selectivo",
+    "texto": "Moralzarzal. Ofertas de empleo. Proceso selectivo",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "No consta en el texto",
+      "grupo": "A2",
+      "nivel_educativo": "",
+      "nivel": "No consta en el texto",
+      "plazas": "1",
+      "sistema": "concurso-oposición",
+      "plazo": "veinte días hábiles contados a partir del siguiente al de la publicación en el “Boletín Oficial del Estado” de la convocatoria"
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/10/BOCM-20261210-60.PDF"
+  },
+  {
+    "cve": "BOCM-20261210-65",
+    "seccion": "III. ADMINISTRACIÓN LOCAL",
+    "subseccion": "",
+    "organismo": "Ayuntamiento de San Fernando de Henares",
+    "suborganismo": "",
+    "tipo": "Ofertas de empleo. Oferta empleo público",
+    "texto": "San Fernando de Henares. Ofertas de empleo. Oferta empleo público",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "No consta en el texto",
+      "grupo": "No consta en el texto",
+      "nivel_educativo": "",
+      "nivel": "No consta en el texto",
+      "plazas": "No consta en el texto",
+      "sistema": "promoción interna",
+      "plazo": "No consta en el texto"
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/10/BOCM-20261210-65.PDF"
+  }
+]
