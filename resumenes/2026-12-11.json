@@ -1,0 +1,761 @@
+[
+  {
+    "cve": "BOCM-20261211-2",
+    "seccion": "I. COMUNIDAD DE MADRID",
+    "subseccion": "B) Autoridades y Personal",
+    "organismo": "CONSEJERÍA DE PRESIDENCIA, JUSTICIA Y ADMINISTRACIÓN LOCAL",
+    "suborganismo": "",
+    "tipo": "Puesto libre designación",
+    "texto": "Orden de 9 de diciembre de 2026, del Consejero de Presidencia, Justicia y Administración Local, por la que se aprueba convocatoria pública para la provisión de un puesto de trabajo vacante en la Consejería de Presidencia, Justicia y Administración Local (Organismo Autónomo Boletín Oficial de la Comunidad de Madrid), por el procedimiento de Libre Designación",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "ver cada puesto",
+      "grupo": "A/B (equivale a A1/A2)",
+      "nivel_educativo": "",
+      "nivel": "Nivel CD 26",
+      "plazas": "1 puesto",
+      "sistema": "libre designación",
+      "plazo": "quince días hábiles a contar desde la fecha de entrada en vigor de esta convocatoria",
+      "puestos": [
+        {
+          "codigo": "5310",
+          "denominacion": "Serv. diarios",
+          "unidad": "Organismo Autonomo Boletin Oficial Comunidad de Madrid Secretaría General Unidad de Producción Servicio de Diarios",
+          "grupo": "A/B (equivale a A1/A2)",
+          "nivel_cd": "26",
+          "especifico": "29.304,60 €",
+          "procedencia": "C. MADRID/ADMON. ESTADO/CCAA",
+          "cuerpos": [
+            "Vinculado a Cualquier Cuerpo O Escala (Admon A)"
+          ],
+          "localidad": "Alcobendas",
+          "jornada": "MAÑ.Y 2 TARDES",
+          "perfil": "-experiencia en coordinación de equipos de trabajo. · - coordinación, supervisión, revisión y control con todas la unidades de diarios de la"
+        }
+      ]
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/11/BOCM-20261211-2.PDF"
+  },
+  {
+    "cve": "BOCM-20261211-3",
+    "seccion": "I. COMUNIDAD DE MADRID",
+    "subseccion": "B) Autoridades y Personal",
+    "organismo": "CONSEJERÍA DE PRESIDENCIA, JUSTICIA Y ADMINISTRACIÓN LOCAL",
+    "suborganismo": "",
+    "tipo": "Puesto libre designación",
+    "texto": "Resolución de 1 de diciembre de 2026, de la Dirección General de Recursos Humanos y Relaciones con la Administración de Justicia de la Consejería de Presidencia, Justicia y Administración Local, por la que se convocan dos puestos de trabajo del Cuerpo de Tramitación Procesal en Oficinas Judiciales por el sistema de Libre Designación",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "Cuerpo de Tramitación Procesal en Oficinas Judiciales; Cuerpo de Tramitación Procesal y Administrativa",
+      "grupo": "No consta en el texto",
+      "nivel_educativo": "",
+      "nivel": "No consta en el texto",
+      "plazas": "2",
+      "sistema": "libre designación",
+      "plazo": "diez días hábiles a contar desde el siguiente al de la publicación de la presente convocatoria en el BOLETÍN OFICIAL DE LA COMUNIDAD DE MADRID"
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/11/BOCM-20261211-3.PDF"
+  },
+  {
+    "cve": "BOCM-20261211-4",
+    "seccion": "I. COMUNIDAD DE MADRID",
+    "subseccion": "B) Autoridades y Personal",
+    "organismo": "CONSEJERÍA DE PRESIDENCIA, JUSTICIA Y ADMINISTRACIÓN LOCAL",
+    "suborganismo": "",
+    "tipo": "Puesto libre designación",
+    "texto": "Resolución de 9 de diciembre de 2026, de la Dirección General de Recursos Humanos y Relaciones con la Administración de Justicia de la Consejería de Presidencia, Justicia y Administración Local, por la que se convocan dos puestos de trabajo del Cuerpo de Gestión Procesal en Oficinas Judiciales por el sistema de Libre Designación",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "Cuerpo de Gestión Procesal en Oficinas Judiciales; Cuerpo de Gestión Procesal y Administrativa",
+      "grupo": "No consta en el texto",
+      "nivel_educativo": "",
+      "nivel": "No consta en el texto",
+      "plazas": "2",
+      "sistema": "libre designación",
+      "plazo": "diez días hábiles a contar desde el siguiente al de la publicación de la presente convocatoria en el BOLETÍN OFICIAL DE LA COMUNIDAD DE MADRID"
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/11/BOCM-20261211-4.PDF"
+  },
+  {
+    "cve": "BOCM-20261211-5",
+    "seccion": "I. COMUNIDAD DE MADRID",
+    "subseccion": "B) Autoridades y Personal",
+    "organismo": "CONSEJERÍA DE ECONOMÍA, HACIENDA Y EMPLEO",
+    "suborganismo": "",
+    "tipo": "Puesto libre designación",
+    "texto": "Orden de 30 de noviembre de 2026, de la Consejera de Economía, Hacienda y Empleo, por la que se aprueba convocatoria pública para la provisión de un puesto de trabajo vacante en la Consejería de Sanidad, de conformidad con el artículo 55 de la Ley 1/1986, de 10 de abril, de la Función Pública de la Comunidad de Madrid, por el procedimiento de Libre Designación",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "ver cada puesto",
+      "grupo": "A (equivale a A1)",
+      "nivel_educativo": "",
+      "nivel": "Nivel CD 28",
+      "plazas": "1 puesto",
+      "sistema": "libre designación",
+      "plazo": "quince días hábiles a contar desde la fecha de entrada en vigor de esta convocatoria",
+      "puestos": [
+        {
+          "codigo": "28462",
+          "denominacion": "Consejeria tecnico de apoyo viceconsejeria direccion y docencia subdireccion investigación documentación area de la unidad internacionalización",
+          "unidad": "Sanidad Sanidad General Investigación General Sanitaria y Fomento de la Innovación y Internacionalización Tecnica",
+          "grupo": "A (equivale a A1)",
+          "nivel_cd": "28",
+          "especifico": "31.585,68 €",
+          "procedencia": "ESTADO/COMUNIDADES AUTONOMAS/COMUNIDAD DE",
+          "cuerpos": [
+            "Madrid/pas",
+            "Vinculado a Cualquier Cuerpo O Escala (Admon A)"
+          ],
+          "localidad": "Madrid",
+          "jornada": "MAÑ.Y 2 TARDES",
+          "perfil": "Experiencia en programas y proyectos internacionales relacionados con · Las ciencias de la salud, especialmente en el marco europeo. · Experiencia en apoyo científico-técnico a investigadores e instituciones · Sanitarias en iniciativas internacionales. · Nivel alto de inglés, hablado y escrito."
+        }
+      ]
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/11/BOCM-20261211-5.PDF"
+  },
+  {
+    "cve": "BOCM-20261211-6",
+    "seccion": "I. COMUNIDAD DE MADRID",
+    "subseccion": "B) Autoridades y Personal",
+    "organismo": "CONSEJERÍA DE ECONOMÍA, HACIENDA Y EMPLEO",
+    "suborganismo": "",
+    "tipo": "Puesto libre designación",
+    "texto": "Orden de 30 de noviembre de 2026, de la Consejera de Economía, Hacienda y Empleo, por la que se aprueba convocatoria pública para la provisión de un puesto de trabajo vacante en la Consejería de Familia, Juventud y Asuntos Sociales (Organismo Autónomo Agencia Madrileña de Atención Social), de conformidad con el artículo 55 de la Ley 1/1986, de 10 de abril, de la Función Pública de la Comunidad de Madrid, por el procedimiento de Libre Designación",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "ver cada puesto",
+      "grupo": "A/B (equivale a A1/A2)",
+      "nivel_educativo": "",
+      "nivel": "Nivel CD 26",
+      "plazas": "1 puesto",
+      "sistema": "libre designación",
+      "plazo": "quince días hábiles a contar desde la fecha de B",
+      "puestos": [
+        {
+          "codigo": "34478",
+          "denominacion": "Organismo serv. madrileña contratacion ii secretaría area servicio",
+          "unidad": "Autonomo Agencia de Atención Social General Contratación Contratacion Ii",
+          "grupo": "A/B (equivale a A1/A2)",
+          "nivel_cd": "26",
+          "especifico": "29.304,60 €",
+          "procedencia": "C. MADRID/ADMON. ESTADO/CCAA",
+          "cuerpos": [
+            "Técnicos Superiores de Administración General (Admon G)",
+            "Superior de Gestión (Admon G)",
+            "Técnicos de Gestión de Administración General (Admon G)",
+            "Equivalente"
+          ],
+          "localidad": "Madrid",
+          "jornada": "IGUAL QUE J PERFIL",
+          "perfil": "Conocimientos de la normativa y procedimientos de contratación del · Sector público. · Experiencia y conocimientos en la tramitación de expedientes de · Contratación pública. · Experiencia en el seguimiento y tramitación de procedimientos · Administrativos. · Experiencia en la elaboración de informes. · Experiencia en trabajo en equipo."
+        }
+      ]
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/11/BOCM-20261211-6.PDF"
+  },
+  {
+    "cve": "BOCM-20261211-7",
+    "seccion": "I. COMUNIDAD DE MADRID",
+    "subseccion": "B) Autoridades y Personal",
+    "organismo": "CONSEJERÍA DE ECONOMÍA, HACIENDA Y EMPLEO",
+    "suborganismo": "",
+    "tipo": "Concurso de méritos",
+    "texto": "Orden de 1 de diciembre de 2026, de la Consejera de Economía, Hacienda y Empleo, por la que se aprueba convocatoria pública para la provisión de un puesto de trabajo vacante en la Consejería de Economía, Hacienda y Empleo por el procedimiento de Concurso de Méritos",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "ver cada puesto",
+      "grupo": "B/C (equivale a A2/C1)",
+      "nivel_educativo": "",
+      "nivel": "Nivel CD 22",
+      "plazas": "1 puesto",
+      "sistema": "concurso de méritos",
+      "plazo": "quince días hábiles a contar desde la fecha de entrada en vigor de la convocatoria",
+      "puestos": [
+        {
+          "codigo": "76560",
+          "denominacion": "Subsec. gestion administrativa ii",
+          "unidad": "Consejeria Economía, Hacienda y Empleo Secretaria General Tecnica Subdireccion General Analisis y Organizacion División Análisis y Organización Area Gestión Económica y Presupuestaria Servicio Gestión Económica Subseccion Gestion Administrativa Ii",
+          "grupo": "B/C (equivale a A2/C1)",
+          "nivel_cd": "22",
+          "especifico": "11.846,64 €",
+          "procedencia": "COMUNIDAD DE MADRID",
+          "cuerpos": [
+            "Administrativos de Administración General (Admon G)",
+            "Técnicos de Gestión de Administración General (Admon G)"
+          ],
+          "localidad": "Madrid",
+          "jornada": "MAÑANA",
+          "perfil": ""
+        }
+      ]
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/11/BOCM-20261211-7.PDF"
+  },
+  {
+    "cve": "BOCM-20261211-10",
+    "seccion": "I. COMUNIDAD DE MADRID",
+    "subseccion": "B) Autoridades y Personal",
+    "organismo": "CONSEJERÍA DE ECONOMÍA, HACIENDA Y EMPLEO",
+    "suborganismo": "",
+    "tipo": "Concurso de méritos",
+    "texto": "Orden de 2 de diciembre de 2026, de la Consejera de Economía, Hacienda y Empleo, por la que se aprueba convocatoria pública para la provisión de puestos de trabajo vacantes en la Consejería Economía, Hacienda y Empleo por el procedimiento de Concurso de Méritos",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "ver cada puesto",
+      "grupo": "C/D (equivale a C1/C2)",
+      "nivel_educativo": "",
+      "nivel": "Nivel CD 16, Nivel CD 18",
+      "plazas": "3 puestos",
+      "sistema": "concurso de méritos",
+      "plazo": "quince días hábiles a contar desde la fecha de entrada en vigor de la convocatoria",
+      "puestos": [
+        {
+          "codigo": "220",
+          "denominacion": "Neg. gestion de bolsas v",
+          "unidad": "Consejeria Economía, Hacienda y Empleo Viceconsejeria Hacienda y Función Pública Direccion General Funcion Publica Subdireccion General Planificacion de Efectivos y Seleccion Area Planificacion Servicio de Bolsas Laborales Seccion Bolsas Laborales Negociado Gestión de Bolsas V",
+          "grupo": "C/D (equivale a C1/C2)",
+          "nivel_cd": "16",
+          "especifico": "8.397,36 €",
+          "procedencia": "COMUNIDAD DE MADRID",
+          "cuerpos": [
+            "Administrativos de Administración General (Admon G)",
+            "Auxiliares de Administración General (Admon G)"
+          ],
+          "localidad": "Madrid",
+          "jornada": "MAÑANA",
+          "perfil": ""
+        },
+        {
+          "codigo": "32314",
+          "denominacion": "Neg. informacion de pagos",
+          "unidad": "Consejeria Economía, Hacienda y Empleo Viceconsejeria Hacienda y Función Pública Direccion General Política Financiera y Tesorería Subdireccion General Tesorería División Pagos y Nominas Area de Pagos y Nominas I Negociado Información de Pagos",
+          "grupo": "C/D (equivale a C1/C2)",
+          "nivel_cd": "18",
+          "especifico": "9.016,56 €",
+          "procedencia": "COMUNIDAD DE MADRID",
+          "cuerpos": [
+            "Administrativos de Administración General (Admon G)",
+            "Auxiliares de Administración General (Admon G)"
+          ],
+          "localidad": "Madrid",
+          "jornada": "MAÑANA",
+          "perfil": ""
+        },
+        {
+          "codigo": "36825",
+          "denominacion": "Neg. gestion de bolsas iv",
+          "unidad": "Consejeria Economía, Hacienda y Empleo Viceconsejeria Hacienda y Función Pública Direccion General Funcion Publica Subdireccion General Planificacion de Efectivos y Seleccion Area Planificacion Servicio de Bolsas Laborales Seccion Bolsas Laborales Negociado Gestión de Bolsas Iv",
+          "grupo": "C/D (equivale a C1/C2)",
+          "nivel_cd": "16",
+          "especifico": "8.397,36 €",
+          "procedencia": "COMUNIDAD DE MADRID",
+          "cuerpos": [
+            "Administrativos de Administración General (Admon G)",
+            "Auxiliares de Administración General (Admon G)"
+          ],
+          "localidad": "Madrid",
+          "jornada": "MAÑANA",
+          "perfil": ""
+        }
+      ]
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/11/BOCM-20261211-10.PDF"
+  },
+  {
+    "cve": "BOCM-20261211-14",
+    "seccion": "I. COMUNIDAD DE MADRID",
+    "subseccion": "B) Autoridades y Personal",
+    "organismo": "CONSEJERÍA DE SANIDAD",
+    "suborganismo": "Servicio Madrileño de Salud",
+    "tipo": "Ejecución sentencia",
+    "texto": "Resolución de 24 de noviembre de 2026, de la Dirección General de Recursos Humanos y Relaciones Laborales del Servicio Madrileño de Salud, por la que en ejecución de sentencia se modifica la puntuación de D. José María Encinas Cañizares de la fase de concurso del proceso selectivo para el acceso a la condición de personal estatutario fijo en la categoría de Pinche del Servicio Madrileño de Salud",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "categoría Pinche del Servicio Madrileño de Salud; categoría de Pinche del Servicio Madrileño de Salud",
+      "grupo": "No consta en el texto",
+      "nivel_educativo": "",
+      "nivel": "No consta en el texto",
+      "plazas": "No consta en el texto",
+      "sistema": "oposición, turno libre",
+      "plazo": "No consta en el texto"
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/11/BOCM-20261211-14.PDF"
+  },
+  {
+    "cve": "BOCM-20261211-15",
+    "seccion": "I. COMUNIDAD DE MADRID",
+    "subseccion": "B) Autoridades y Personal",
+    "organismo": "CONSEJERÍA DE FAMILIA, JUVENTUD Y ASUNTOS SOCIALES",
+    "suborganismo": "",
+    "tipo": "Concurso de méritos",
+    "texto": "Orden de 1 de diciembre de 2026, de la Consejería de Familia, Juventud y Asuntos Sociales, por la que se aprueba convocatoria pública para la provisión de puestos de trabajo vacantes en la Consejería de Familia, Juventud y Asuntos Sociales por el procedimiento de Concurso de Méritos",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "ver cada puesto",
+      "grupo": "B/C (equivale a A2/C1)",
+      "nivel_educativo": "",
+      "nivel": "Nivel CD 22",
+      "plazas": "7 puestos",
+      "sistema": "concurso de méritos",
+      "plazo": "quince días hábiles a contar desde la fecha de entrada en vigor de la convocatoria",
+      "puestos": [
+        {
+          "codigo": "26226",
+          "denominacion": "Subsec. contratacion administrativa",
+          "unidad": "Consejeria Familia, Juventud y Asuntos Sociales Secretaria General Tecnica Subdireccion General Gestión Económico-administrativa División de Contratación Area Contratación Administrativa Servicio Contratación I Subseccion Contratación Administrativa",
+          "grupo": "B/C (equivale a A2/C1)",
+          "nivel_cd": "22",
+          "especifico": "11.846,64 €",
+          "procedencia": "COMUNIDAD DE MADRID",
+          "cuerpos": [
+            "Técnicos de Gestión de Administración General (Admon G)",
+            "Administrativos de Administración General (Admon G)"
+          ],
+          "localidad": "Madrid",
+          "jornada": "MAÑANA",
+          "perfil": ""
+        },
+        {
+          "codigo": "34460",
+          "denominacion": "Subsec. tramitacion administrativa",
+          "unidad": "Consejeria Familia, Juventud y Asuntos Sociales Viceconsejeria Familia, Juventud y Asuntos Sociales Direccion General Atencion a Personas Con Discapacidad Subdireccion General Valoración de la Discapacidad y Atención Temprana Centro Base Numero 2 Subseccion Tramitacion Administrativa",
+          "grupo": "B/C (equivale a A2/C1)",
+          "nivel_cd": "22",
+          "especifico": "11.846,64 €",
+          "procedencia": "COMUNIDAD DE MADRID",
+          "cuerpos": [
+            "Técnicos de Gestión de Administración General (Admon G)",
+            "Administrativos de Administración General (Admon G)"
+          ],
+          "localidad": "Madrid",
+          "jornada": "MAÑANA",
+          "perfil": ""
+        },
+        {
+          "codigo": "40122",
+          "denominacion": "Subsec. gestion administrativa",
+          "unidad": "Consejeria Familia, Juventud y Asuntos Sociales Secretaria General Tecnica Subseccion Gestión Administrativa",
+          "grupo": "B/C (equivale a A2/C1)",
+          "nivel_cd": "22",
+          "especifico": "11.846,64 €",
+          "procedencia": "COMUNIDAD DE MADRID",
+          "cuerpos": [
+            "Técnicos de Gestión de Administración General (Admon G)",
+            "Administrativos de Administración General (Admon G)"
+          ],
+          "localidad": "Madrid",
+          "jornada": "MAÑANA",
+          "perfil": ""
+        },
+        {
+          "codigo": "58132",
+          "denominacion": "Subsec. tramitacion administrativa iii",
+          "unidad": "Consejeria Familia, Juventud y Asuntos Sociales Secretaria General Tecnica Subdireccion General Regimen Juridico y Desarrollo Normativo Area Recursos y Responsabilidad Patrimonial Subseccion Tramitacion Administrativa Iii",
+          "grupo": "B/C (equivale a A2/C1)",
+          "nivel_cd": "22",
+          "especifico": "11.846,64 €",
+          "procedencia": "COMUNIDAD DE MADRID",
+          "cuerpos": [
+            "Técnicos de Gestión de Administración General (Admon G)",
+            "Administrativos de Administración General (Admon G)"
+          ],
+          "localidad": "Madrid",
+          "jornada": "MAÑANA",
+          "perfil": ""
+        },
+        {
+          "codigo": "64795",
+          "denominacion": "Subsec. tramitacion",
+          "unidad": "Consejeria Familia, Juventud y Asuntos Sociales Viceconsejeria Familia, Juventud y Asuntos Sociales Direccion General Atencion Al Mayor y a la Dependencia Subdireccion General Centros y Gestión de Plazas Area de Gestión de Acceso a Centros Servicio Atención a Personas Mayores Dependientes Subseccion Tramitación",
+          "grupo": "B/C (equivale a A2/C1)",
+          "nivel_cd": "22",
+          "especifico": "11.846,64 €",
+          "procedencia": "COMUNIDAD DE MADRID",
+          "cuerpos": [
+            "Técnicos de Gestión de Administración General (Admon G)",
+            "Administrativos de Administración General (Admon G)"
+          ],
+          "localidad": "Madrid",
+          "jornada": "MAÑANA",
+          "perfil": ""
+        },
+        {
+          "codigo": "78179",
+          "denominacion": "Subsec. tramitacion administrativa",
+          "unidad": "Consejeria Familia, Juventud y Asuntos Sociales Viceconsejeria Familia, Juventud y Asuntos Sociales Direccion General Atencion a Personas Con Discapacidad Subdireccion General Valoración de la Discapacidad y Atención Temprana Centro Base Numero 5 Subseccion Tramitacion Administrativa",
+          "grupo": "B/C (equivale a A2/C1)",
+          "nivel_cd": "22",
+          "especifico": "11.846,64 €",
+          "procedencia": "COMUNIDAD DE MADRID",
+          "cuerpos": [
+            "Técnicos de Gestión de Administración General (Admon G)",
+            "Administrativos de Administración General (Admon G)"
+          ],
+          "localidad": "Madrid",
+          "jornada": "MAÑANA",
+          "perfil": ""
+        },
+        {
+          "codigo": "79333",
+          "denominacion": "Subsec. gestion administrativa i",
+          "unidad": "Consejeria Familia, Juventud y Asuntos Sociales Viceconsejeria Familia, Juventud y Asuntos Sociales Direccion General Evaluación, Calidad e Innovación Subdireccion General Inspección de Centros y Servicios Sociales Subseccion de Gestion Administrativa I",
+          "grupo": "B/C (equivale a A2/C1)",
+          "nivel_cd": "22",
+          "especifico": "11.846,64 €",
+          "procedencia": "COMUNIDAD DE MADRID",
+          "cuerpos": [
+            "Técnicos de Gestión de Administración General (Admon G)",
+            "Administrativos de Administración General (Admon G)"
+          ],
+          "localidad": "Madrid",
+          "jornada": "MAÑANA",
+          "perfil": ""
+        }
+      ]
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/11/BOCM-20261211-15.PDF"
+  },
+  {
+    "cve": "BOCM-20261211-16",
+    "seccion": "I. COMUNIDAD DE MADRID",
+    "subseccion": "B) Autoridades y Personal",
+    "organismo": "CONSEJERÍA DE FAMILIA, JUVENTUD Y ASUNTOS SOCIALES",
+    "suborganismo": "",
+    "tipo": "Concurso de méritos",
+    "texto": "Orden de 1 de diciembre de 2026, de la Consejería de Familia, Juventud y Asuntos Sociales, por la que se aprueba convocatoria pública para la provisión de puestos de trabajo vacantes en la Consejería de Familia, Juventud y Asuntos Sociales, por el procedimiento de Concurso de Méritos",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "ver cada puesto",
+      "grupo": "C/D (equivale a C1/C2), D (equivale a C2)",
+      "nivel_educativo": "",
+      "nivel": "Nivel CD 18, Nivel CD 14",
+      "plazas": "5 puestos",
+      "sistema": "concurso de méritos",
+      "plazo": "quince días hábiles a contar desde la fecha de entrada en vigor de la convocatoria",
+      "puestos": [
+        {
+          "codigo": "29553",
+          "denominacion": "Neg. apoyo ii",
+          "unidad": "Consejeria Familia, Juventud y Asuntos Sociales Viceconsejeria Familia, Juventud y Asuntos Sociales Direccion General Atencion Al Mayor y a la Dependencia Subdireccion General Prestaciones de Dependencia Area de Gestión Económica, Prestaciones y Recursos Servicio de Gestión de Recibos de Residencias Negociado de Apoyo Ii",
+          "grupo": "C/D (equivale a C1/C2)",
+          "nivel_cd": "18",
+          "especifico": "9.016,56 €",
+          "procedencia": "COMUNIDAD DE MADRID",
+          "cuerpos": [
+            "Administrativos de Administración General (Admon G)",
+            "Auxiliares de Administración General (Admon G)"
+          ],
+          "localidad": "Madrid",
+          "jornada": "MAÑANA",
+          "perfil": ""
+        },
+        {
+          "codigo": "31381",
+          "denominacion": "Neg. apoyo administrativo",
+          "unidad": "Consejeria Familia, Juventud y Asuntos Sociales Viceconsejeria Familia, Juventud y Asuntos Sociales Direccion General Atencion a Personas Con Discapacidad Subdireccion General Atención a Personas Con Discapacidad y Con Enfermedad Mental Area Atención a Personas Con Discapacidad Negociado Apoyo Administrativo",
+          "grupo": "C/D (equivale a C1/C2)",
+          "nivel_cd": "18",
+          "especifico": "9.016,56 €",
+          "procedencia": "COMUNIDAD DE MADRID",
+          "cuerpos": [
+            "Administrativos de Administración General (Admon G)",
+            "Auxiliares de Administración General (Admon G)"
+          ],
+          "localidad": "Madrid",
+          "jornada": "MAÑANA",
+          "perfil": ""
+        },
+        {
+          "codigo": "33485",
+          "denominacion": "Auxiliar administrativo",
+          "unidad": "Consejeria Familia, Juventud y Asuntos Sociales Viceconsejeria Familia, Juventud y Asuntos Sociales Direccion General Atencion a Personas Con Discapacidad Subdireccion General Atención a Personas Con Discapacidad y Con Enfermedad Mental",
+          "grupo": "D (equivale a C2)",
+          "nivel_cd": "14",
+          "especifico": "6.780,12 €",
+          "procedencia": "COMUNIDAD DE MADRID",
+          "cuerpos": [
+            "Auxiliares de Administración General (Admon G)"
+          ],
+          "localidad": "Madrid",
+          "jornada": "MAÑANA",
+          "perfil": ""
+        },
+        {
+          "codigo": "47816",
+          "denominacion": "Neg. apoyo administrativo ii",
+          "unidad": "Consejeria Familia, Juventud y Asuntos Sociales Viceconsejeria Familia, Juventud y Asuntos Sociales Direccion General Atencion Al Mayor y a la Dependencia Subdireccion General Centros y Gestión de Plazas Area de Gestión de Acceso a Centros Servicio Atención a Personas Mayores Dependientes Negociado Apoyo Administrativo Ii",
+          "grupo": "C/D (equivale a C1/C2)",
+          "nivel_cd": "18",
+          "especifico": "9.016,56 €",
+          "procedencia": "COMUNIDAD DE MADRID",
+          "cuerpos": [
+            "Administrativos de Administración General (Admon G)",
+            "Auxiliares de Administración General (Admon G)"
+          ],
+          "localidad": "Madrid",
+          "jornada": "MAÑANA",
+          "perfil": ""
+        },
+        {
+          "codigo": "50305",
+          "denominacion": "Neg. apoyo administrativo",
+          "unidad": "Consejeria Familia, Juventud y Asuntos Sociales Secretaria General Tecnica Subdireccion General Regimen Juridico y Desarrollo Normativo Area Recursos y Responsabilidad Patrimonial Negociado Apoyo Administrativo",
+          "grupo": "C/D (equivale a C1/C2)",
+          "nivel_cd": "18",
+          "especifico": "9.016,56 €",
+          "procedencia": "COMUNIDAD DE MADRID",
+          "cuerpos": [
+            "Administrativos de Administración General (Admon G)",
+            "Auxiliares de Administración General (Admon G)"
+          ],
+          "localidad": "Madrid",
+          "jornada": "MAÑANA",
+          "perfil": ""
+        }
+      ]
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/11/BOCM-20261211-16.PDF"
+  },
+  {
+    "cve": "BOCM-20261211-18",
+    "seccion": "I. COMUNIDAD DE MADRID",
+    "subseccion": "B) Autoridades y Personal",
+    "organismo": "CÁMARA DE CUENTAS DE LA COMUNIDAD DE MADRID",
+    "suborganismo": "",
+    "tipo": "Concurso específico",
+    "texto": "Resolución de 30 de noviembre de 2026, del Presidente de la Cámara de Cuentas de la Comunidad de Madrid, por la que se hace público el Acuerdo del Consejo, de 30 de noviembre de 2026, por el que se aprueba convocatoria pública de puestos de trabajo para su provisión por el sistema de concurso específico",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "Cuerpo Escala y/o Especialidad de procedencia",
+      "grupo": "No consta en el texto",
+      "nivel_educativo": "",
+      "nivel": "No consta en el texto",
+      "plazas": "1",
+      "sistema": "concurso de méritos, libre designación, promoción interna, comisión de servicios",
+      "plazo": "quince días hábiles a contar desde el siguiente a la publicación de esta convocatoria en el BOLETÍN OFI- CIAL DE LA COMUNIDAD DE MADRID"
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/11/BOCM-20261211-18.PDF"
+  },
+  {
+    "cve": "BOCM-20261211-20",
+    "seccion": "I. COMUNIDAD DE MADRID",
+    "subseccion": "B) Autoridades y Personal",
+    "organismo": "UNIVERSIDAD COMPLUTENSE DE MADRID",
+    "suborganismo": "",
+    "tipo": "Concurso cuerpos docentes",
+    "texto": "Resolución de 25 de noviembre de 2026, de la Universidad Complutense de Madrid, por la que se convoca concurso de acceso a plazas de cuerpos docentes universitarios",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "No consta en el texto",
+      "grupo": "No consta en el texto",
+      "nivel_educativo": "",
+      "nivel": "No consta en el texto",
+      "plazas": "No consta en el texto",
+      "sistema": "No consta en el texto",
+      "plazo": "No consta en el texto"
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/11/BOCM-20261211-20.PDF"
+  },
+  {
+    "cve": "BOCM-20261211-54",
+    "seccion": "III. ADMINISTRACIÓN LOCAL",
+    "subseccion": "",
+    "organismo": "Ayuntamiento de Alcobendas",
+    "suborganismo": "",
+    "tipo": "Ofertas de empleo. Proceso selectivo",
+    "texto": "Alcobendas. Ofertas de empleo. Proceso selectivo",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "Escala de Administración General; categoría profesional Auxiliar Administrativo; Escala Administración General; categoría de Auxiliar Administrativo",
+      "grupo": "C2",
+      "nivel_educativo": "",
+      "nivel": "No consta en el texto",
+      "plazas": "1",
+      "sistema": "No consta en el texto",
+      "plazo": "DIEZ días HÁBILES contados a partir del siguiente a la publicación de la resolución, a fin de subsanar el defecto que haya motivado su exclusión o su no inclusión expresa"
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/11/BOCM-20261211-54.PDF"
+  },
+  {
+    "cve": "BOCM-20261211-55",
+    "seccion": "III. ADMINISTRACIÓN LOCAL",
+    "subseccion": "",
+    "organismo": "Ayuntamiento de Alcobendas",
+    "suborganismo": "",
+    "tipo": "Ofertas de empleo. Proceso selectivo",
+    "texto": "Alcobendas. Ofertas de empleo. Proceso selectivo",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "Escala de Administración General; categoría profesional Auxiliar Administrativo; Escala Administración General; categoría de Auxiliar Administrativo",
+      "grupo": "C2",
+      "nivel_educativo": "",
+      "nivel": "No consta en el texto",
+      "plazas": "1",
+      "sistema": "No consta en el texto",
+      "plazo": "DIEZ días HÁBILES contados a partir del siguiente a la publicación de la resolución, a fin de subsanar el defecto que haya motivado su exclusión o su no inclusión expresa"
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/11/BOCM-20261211-55.PDF"
+  },
+  {
+    "cve": "BOCM-20261211-56",
+    "seccion": "III. ADMINISTRACIÓN LOCAL",
+    "subseccion": "",
+    "organismo": "Ayuntamiento de Alcobendas",
+    "suborganismo": "",
+    "tipo": "Ofertas de empleo. Proceso selectivo",
+    "texto": "Alcobendas. Ofertas de empleo. Proceso selectivo",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "Escala de Administración General; Escala Administración General; Subescala Administrativo; categoría de Administrativo/a",
+      "grupo": "C1, C2",
+      "nivel_educativo": "",
+      "nivel": "No consta en el texto",
+      "plazas": "1",
+      "sistema": "No consta en el texto",
+      "plazo": "DIEZ días HÁBILES contados a partir del siguiente a la publicación de la resolución, a fin de subsanar el defecto que haya motivado su exclusión o su no inclusión expresa"
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/11/BOCM-20261211-56.PDF"
+  },
+  {
+    "cve": "BOCM-20261211-59",
+    "seccion": "III. ADMINISTRACIÓN LOCAL",
+    "subseccion": "",
+    "organismo": "Ayuntamiento de Arganda del Rey",
+    "suborganismo": "",
+    "tipo": "Ofertas de empleo. Proceso selectivo",
+    "texto": "Arganda del Rey. Ofertas de empleo. Proceso selectivo",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "No consta en el texto",
+      "grupo": "C1, A1, A2",
+      "nivel_educativo": "",
+      "nivel": "No consta en el texto",
+      "plazas": "4, 1, 3",
+      "sistema": "concurso-oposición, turno libre",
+      "plazo": "20 días hábiles desde el día siguiente a la publicación en el BOE"
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/11/BOCM-20261211-59.PDF"
+  },
+  {
+    "cve": "BOCM-20261211-60",
+    "seccion": "III. ADMINISTRACIÓN LOCAL",
+    "subseccion": "",
+    "organismo": "Ayuntamiento de Boadilla del Monte",
+    "suborganismo": "",
+    "tipo": "Ofertas de empleo. Proceso selectivo",
+    "texto": "Boadilla del Monte. Ofertas de empleo. Proceso selectivo",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "No consta en el texto",
+      "grupo": "C1",
+      "nivel_educativo": "",
+      "nivel": "No consta en el texto",
+      "plazas": "No consta en el texto",
+      "sistema": "No consta en el texto",
+      "plazo": "15 días hábiles contados a partir del siguiente al de la publicación en el “Boletín Oficial del Estado” de la respectiva convocatoria"
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/11/BOCM-20261211-60.PDF"
+  },
+  {
+    "cve": "BOCM-20261211-62",
+    "seccion": "III. ADMINISTRACIÓN LOCAL",
+    "subseccion": "",
+    "organismo": "Ayuntamiento de Colmenarejo",
+    "suborganismo": "",
+    "tipo": "Ofertas de empleo. Proceso selectivo",
+    "texto": "Colmenarejo. Ofertas de empleo. Proceso selectivo",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "Cuerpo de Policía Local; categoría Oficial; categoría de Oficial",
+      "grupo": "C1",
+      "nivel_educativo": "",
+      "nivel": "No consta en el texto",
+      "plazas": "2",
+      "sistema": "concurso-oposición, promoción interna",
+      "plazo": "veinte días hábiles contados a partir del día siguiente de la publicación del extracto del anuncio de la convocatoria en el “Boletín Oficial del Estado”"
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/11/BOCM-20261211-62.PDF"
+  },
+  {
+    "cve": "BOCM-20261211-63",
+    "seccion": "III. ADMINISTRACIÓN LOCAL",
+    "subseccion": "",
+    "organismo": "Ayuntamiento de Colmenar Viejo",
+    "suborganismo": "",
+    "tipo": "Ofertas de empleo. Proceso selectivo",
+    "texto": "Colmenar Viejo. Ofertas de empleo. Proceso selectivo",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "No consta en el texto",
+      "grupo": "A2",
+      "nivel_educativo": "",
+      "nivel": "No consta en el texto",
+      "plazas": "1",
+      "sistema": "No consta en el texto",
+      "plazo": "No consta en el texto"
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/11/BOCM-20261211-63.PDF"
+  },
+  {
+    "cve": "BOCM-20261211-68",
+    "seccion": "III. ADMINISTRACIÓN LOCAL",
+    "subseccion": "",
+    "organismo": "Ayuntamiento de Fuenlabrada",
+    "suborganismo": "",
+    "tipo": "Ofertas de empleo. Proceso selectivo",
+    "texto": "Fuenlabrada. Ofertas de empleo. Proceso selectivo",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "No consta en el texto",
+      "grupo": "No consta en el texto",
+      "nivel_educativo": "",
+      "nivel": "No consta en el texto",
+      "plazas": "1",
+      "sistema": "libre designación",
+      "plazo": "diez días hábiles contados a partir del día siguiente a la publicación del extracto de la convocatoria en el BOLETÍN OFICIAL DE LA COMUNIDAD DE MADRID"
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/11/BOCM-20261211-68.PDF"
+  },
+  {
+    "cve": "BOCM-20261211-78",
+    "seccion": "III. ADMINISTRACIÓN LOCAL",
+    "subseccion": "",
+    "organismo": "Ayuntamiento de Navalafuente",
+    "suborganismo": "",
+    "tipo": "Ofertas de empleo. Oferta empleo público",
+    "texto": "Navalafuente. Ofertas de empleo. Oferta empleo público",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "No consta en el texto",
+      "grupo": "A1, B, C2",
+      "nivel_educativo": "",
+      "nivel": "No consta en el texto",
+      "plazas": "1",
+      "sistema": "No consta en el texto",
+      "plazo": "No consta en el texto"
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/11/BOCM-20261211-78.PDF"
+  }
+]
