@@ -1,0 +1,561 @@
+[
+  {
+    "cve": "BOCM-20261222-2",
+    "seccion": "I. COMUNIDAD DE MADRID",
+    "subseccion": "B) Autoridades y Personal",
+    "organismo": "CONSEJERÍA DE PRESIDENCIA, JUSTICIA Y ADMINISTRACIÓN LOCAL",
+    "suborganismo": "",
+    "tipo": "Concurso de méritos",
+    "texto": "Orden de 15 de diciembre de 2026, del Consejero de Presidencia, Justicia y Administración Local, por la que se aprueba convocatoria pública para la provisión de varios puestos de trabajo vacantes en la Consejería de Presidencia, Justicia y Administración Local, por el procedimiento de Concurso de Méritos",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "ver cada puesto",
+      "grupo": "B/C (equivale a A2/C1), C/D (equivale a C1/C2)",
+      "nivel_educativo": "",
+      "nivel": "Nivel CD 22, Nivel CD 18",
+      "plazas": "3 puestos",
+      "sistema": "concurso de méritos",
+      "plazo": "quince días hábiles a contar desde la fecha de entrada en vigor de la convocatoria",
+      "puestos": [
+        {
+          "codigo": "1525",
+          "denominacion": "Subsec. tramitacion administrativa iii",
+          "unidad": "Consejeria Presidencia, Justicia y Administración Local Abogacía General de la Comunidad de Madrid Subdireccion General de Lo Contencioso Subseccion Tramitacion Administrativa Iii",
+          "grupo": "B/C (equivale a A2/C1)",
+          "nivel_cd": "22",
+          "especifico": "11.846,64 €",
+          "procedencia": "COMUNIDAD DE MADRID",
+          "cuerpos": [
+            "Técnicos de Gestión de Administración General (Admon G)",
+            "Administrativos de Administración General (Admon G)"
+          ],
+          "localidad": "Madrid",
+          "jornada": "MAÑANA",
+          "perfil": ""
+        },
+        {
+          "codigo": "40088",
+          "denominacion": "Neg. publicaciones externas",
+          "unidad": "Organismo Autonomo Boletin Oficial Comunidad de Madrid Secretaría General Servicio Inserciones Subseccion Registro Negociado Publicaciones Externas",
+          "grupo": "C/D (equivale a C1/C2)",
+          "nivel_cd": "18",
+          "especifico": "9.016,56 €",
+          "procedencia": "COMUNIDAD DE MADRID",
+          "cuerpos": [
+            "Administrativos de Administración General (Admon G)",
+            "Auxiliares de Administración General (Admon G)"
+          ],
+          "localidad": "Madrid",
+          "jornada": "MAÑANA",
+          "perfil": ""
+        },
+        {
+          "codigo": "47711",
+          "denominacion": "Subsec. tramitacion administrativa i",
+          "unidad": "Consejeria Presidencia, Justicia y Administración Local Abogacía General de la Comunidad de Madrid Subdireccion General de Lo Contencioso",
+          "grupo": "B/C (equivale a A2/C1)",
+          "nivel_cd": "22",
+          "especifico": "11.846,64 €",
+          "procedencia": "COMUNIDAD DE MADRID",
+          "cuerpos": [
+            "Técnicos de Gestión de Administración General (Admon G)",
+            "Administrativos de Administración General (Admon G)",
+            "Equivalente"
+          ],
+          "localidad": "Madrid",
+          "jornada": "MAÑANA",
+          "perfil": ""
+        }
+      ]
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/22/BOCM-20261222-2.PDF"
+  },
+  {
+    "cve": "BOCM-20261222-3",
+    "seccion": "I. COMUNIDAD DE MADRID",
+    "subseccion": "B) Autoridades y Personal",
+    "organismo": "CONSEJERÍA DE PRESIDENCIA, JUSTICIA Y ADMINISTRACIÓN LOCAL",
+    "suborganismo": "Planifica Madrid. Proyectos y Obras, M. P., S. A.",
+    "tipo": "Bolsa de trabajo",
+    "texto": "Resolución de 14 de diciembre de 2026, del Consejero Delegado de Planifica Madrid, Proyectos y Obras, M. P., S. A., por la que se aprueba y publica la constitución de la bolsa de trabajo de personal laboral temporal, de la categoría profesional de Titulado Superior (Grupo I, Nivel 9, Área A), especialidad Arquitectura, de la empresa pública de la Comunidad de Madrid, Planifica Madrid, Proyectos y Obras, M. P., S. A",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "categoría profesional de Titulado Superior; especialidad Arquitectura; especialidad de Arquitectura y recibida del Tribunal Calificador la relación de aspirantes",
+      "grupo": "Grupo I (laboral), Nivel 9, Área A",
+      "nivel_educativo": "",
+      "nivel": "Nivel 9",
+      "plazas": "4",
+      "sistema": "bolsa de empleo",
+      "plazo": "No consta en el texto"
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/22/BOCM-20261222-3.PDF"
+  },
+  {
+    "cve": "BOCM-20261222-6",
+    "seccion": "I. COMUNIDAD DE MADRID",
+    "subseccion": "B) Autoridades y Personal",
+    "organismo": "CONSEJERÍA DE ECONOMÍA, HACIENDA Y EMPLEO",
+    "suborganismo": "",
+    "tipo": "Concurso de méritos",
+    "texto": "Orden de 14 de diciembre de 2026, de la Consejera de Economía, Hacienda y Empleo, por la que se aprueba convocatoria pública para la provisión de varios puestos de trabajo vacantes en la Consejería de Economía, Hacienda y Empleo por el procedimiento de Concurso de Méritos",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "ver cada puesto",
+      "grupo": "B/C (equivale a A2/C1), D (equivale a C2), A/B (equivale a A1/A2)",
+      "nivel_educativo": "",
+      "nivel": "Nivel CD 20, Nivel CD 14, Nivel CD 22, Nivel CD 25",
+      "plazas": "6 puestos",
+      "sistema": "concurso de méritos",
+      "plazo": "quince días hábiles a contar desde la fecha de entrada en vigor de la convocatoria",
+      "puestos": [
+        {
+          "codigo": "227",
+          "denominacion": "Neg. gestion de bolsas vi",
+          "unidad": "Consejeria Economía, Hacienda y Empleo Viceconsejeria Hacienda y Función Pública Direccion General Funcion Publica Subdireccion General Planificacion de Efectivos y Seleccion Area Planificacion Servicio de Bolsas Laborales Seccion Bolsas Laborales Ii Negociado Gestión de Bolsas Vi",
+          "grupo": "B/C (equivale a A2/C1)",
+          "nivel_cd": "20",
+          "especifico": "9.938,76 €",
+          "procedencia": "COMUNIDAD DE MADRID",
+          "cuerpos": [
+            "Técnicos de Gestión de Administración General (Admon G)",
+            "Administrativos de Administración General (Admon G)"
+          ],
+          "localidad": "Madrid",
+          "jornada": "MAÑANA",
+          "perfil": ""
+        },
+        {
+          "codigo": "31506",
+          "denominacion": "Auxiliar administrativo",
+          "unidad": "Consejeria Economía, Hacienda y Empleo Viceconsejeria Hacienda y Función Pública Direccion General Funcion Publica Subdireccion General Actuaciones Juridicas, Programación y Gestión del Conocimiento Area Formacion Especializada y Documentacion",
+          "grupo": "D (equivale a C2)",
+          "nivel_cd": "14",
+          "especifico": "6.780,12 €",
+          "procedencia": "COMUNIDAD DE MADRID",
+          "cuerpos": [
+            "Auxiliares de Administración General (Admon G)"
+          ],
+          "localidad": "Madrid",
+          "jornada": "MAÑANA",
+          "perfil": ""
+        },
+        {
+          "codigo": "34890",
+          "denominacion": "Subsec. gestion administrativa",
+          "unidad": "Consejeria Economía, Hacienda y Empleo Viceconsejeria Hacienda y Función Pública Direccion General Funcion Publica Subdireccion General Actuaciones Juridicas, Programación y Gestión del Conocimiento Area de Recursos y Compatibilidades Subseccion Gestión Administrativa",
+          "grupo": "B/C (equivale a A2/C1)",
+          "nivel_cd": "22",
+          "especifico": "11.846,64 €",
+          "procedencia": "COMUNIDAD DE MADRID",
+          "cuerpos": [
+            "Técnicos de Gestión de Administración General (Admon G)",
+            "Administrativos de Administración General (Admon G)"
+          ],
+          "localidad": "Madrid",
+          "jornada": "MAÑANA",
+          "perfil": ""
+        },
+        {
+          "codigo": "36830",
+          "denominacion": "Subsec. gestion de convocatorias",
+          "unidad": "Consejeria Economía, Hacienda y Empleo Viceconsejeria Hacienda y Función Pública Direccion General Funcion Publica Subdireccion General Planificacion de Efectivos y Seleccion Area de Seleccion Unidad Tecnica de Coordinacion de Procesos Selectivos I Servicio Planificacion de Efectivos y Seleccion Subseccion Gestión de Convocatorias",
+          "grupo": "B/C (equivale a A2/C1)",
+          "nivel_cd": "22",
+          "especifico": "11.846,64 €",
+          "procedencia": "COMUNIDAD DE MADRID",
+          "cuerpos": [
+            "Técnicos de Gestión de Administración General (Admon G)",
+            "Administrativos de Administración General (Admon G)"
+          ],
+          "localidad": "Madrid",
+          "jornada": "MAÑANA",
+          "perfil": ""
+        },
+        {
+          "codigo": "74663",
+          "denominacion": "Subsec. apoyo administrativo",
+          "unidad": "Consejeria Economía, Hacienda y Empleo Viceconsejeria Hacienda y Función Pública Direccion General Funcion Publica Subdireccion General Actuaciones Juridicas, Programación y Gestión del Conocimiento Area de Recursos y Compatibilidades Subseccion Apoyo Administrativo",
+          "grupo": "B/C (equivale a A2/C1)",
+          "nivel_cd": "22",
+          "especifico": "11.846,64 €",
+          "procedencia": "COMUNIDAD DE MADRID",
+          "cuerpos": [
+            "Técnicos de Gestión de Administración General (Admon G)",
+            "Administrativos de Administración General (Admon G)"
+          ],
+          "localidad": "Madrid",
+          "jornada": "MAÑANA",
+          "perfil": ""
+        },
+        {
+          "codigo": "80495",
+          "denominacion": "Sec. bolsas laborales ii",
+          "unidad": "Consejeria Economía, Hacienda y Empleo Viceconsejeria Hacienda y Función Pública Direccion General Funcion Publica Subdireccion General Planificacion de Efectivos y Seleccion Area Planificacion Servicio de Bolsas Laborales Seccion Bolsas Laborales Ii",
+          "grupo": "A/B (equivale a A1/A2)",
+          "nivel_cd": "25",
+          "especifico": "17.075,52 €",
+          "procedencia": "COMUNIDAD DE MADRID",
+          "cuerpos": [
+            "Técnicos Superiores de Administración General (Admon G)",
+            "Técnicos de Gestión de Administración General (Admon G)"
+          ],
+          "localidad": "Madrid",
+          "jornada": "MAÑANA",
+          "perfil": ""
+        }
+      ]
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/22/BOCM-20261222-6.PDF"
+  },
+  {
+    "cve": "BOCM-20261222-14",
+    "seccion": "I. COMUNIDAD DE MADRID",
+    "subseccion": "B) Autoridades y Personal",
+    "organismo": "CONSEJERÍA DE EDUCACIÓN, CIENCIA Y UNIVERSIDADES",
+    "suborganismo": "",
+    "tipo": "Puesto libre designación",
+    "texto": "Orden 6010/2026, de 14 de diciembre, de la Consejera de Educación, Ciencia y Universidades, por la que se aprueba convocatoria pública para la provisión de un puesto de trabajo vacante en la Consejería de Educación, Ciencia y Universidades, por el procedimiento de Libre Designación",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "ver cada puesto",
+      "grupo": "A/B (equivale a A1/A2)",
+      "nivel_educativo": "",
+      "nivel": "Nivel CD 26",
+      "plazas": "1 puesto",
+      "sistema": "libre designación",
+      "plazo": "quince días hábiles a contar desde la fecha de entrada en vigor de esta convocatoria",
+      "puestos": [
+        {
+          "codigo": "78792",
+          "denominacion": "Serv. gestion economica ii",
+          "unidad": "Consejeria Educación, Ciencia y Universidades Secretaria General Tecnica Subdireccion General Regimen Economico-presupuestario Area Gestión y Control del Gasto Servicio Gestion Economica Ii",
+          "grupo": "A/B (equivale a A1/A2)",
+          "nivel_cd": "26",
+          "especifico": "29.304,60 €",
+          "procedencia": "COMUNIDAD DE MADRID",
+          "cuerpos": [
+            "Superior de Gestión (Admon G)",
+            "Técnicos Superiores de Administración General (Admon G)",
+            "Técnicos de Gestión de Administración General (Admon G)"
+          ],
+          "localidad": "Madrid",
+          "jornada": "MAÑ.Y 2 TARDES",
+          "perfil": "- experiencia en el control general de la ejecución de los créditos de anticipos de caja fija · Gestionados por las cajas pagadoras. · - experiencia en la verificación de la operativa trimestral en relación a los estados de · Situación de caja y fondos de cajas. · - experiencia en la supervisión de informes oficiales del estado de situación de caja y fondos, · Acta de arqueo de efectivo, conciliación bancaria y certificados bancarios de las cuentas · Asociadas. · - experiencia en el control de la operativa de cierre y apertura presupuestaria en la gestión de · Los anticipos de caja fija y pagos a justificar."
+        }
+      ]
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/22/BOCM-20261222-14.PDF"
+  },
+  {
+    "cve": "BOCM-20261222-15",
+    "seccion": "I. COMUNIDAD DE MADRID",
+    "subseccion": "B) Autoridades y Personal",
+    "organismo": "CONSEJERÍA DE EDUCACIÓN, CIENCIA Y UNIVERSIDADES",
+    "suborganismo": "",
+    "tipo": "Convocatoria personal docente",
+    "texto": "Resolución de 4 de diciembre de 2026, de la Dirección General de Recursos Humanos, por la que se convoca lista extraordinaria permanentemente abierta en determinada especialidad y cuerpo",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "No consta en el texto",
+      "grupo": "A1, A2",
+      "nivel_educativo": "",
+      "nivel": "No consta en el texto",
+      "plazas": "No consta en el texto",
+      "sistema": "interinidad",
+      "plazo": "No consta en el texto"
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/22/BOCM-20261222-15.PDF"
+  },
+  {
+    "cve": "BOCM-20261222-18",
+    "seccion": "I. COMUNIDAD DE MADRID",
+    "subseccion": "B) Autoridades y Personal",
+    "organismo": "CONSEJERÍA DE MEDIO AMBIENTE, AGRICULTURA E INTERIOR",
+    "suborganismo": "",
+    "tipo": "Puesto libre designación",
+    "texto": "Orden 5159/2026, de 14 de diciembre, del Consejero de Medio Ambiente, Agricultura e Interior, por la que se aprueba convocatoria pública para la provisión de puestos de trabajo vacantes en la Consejería de Medio Ambiente, Agricultura e Interior, por el procedimiento de Libre Designación",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "ver cada puesto",
+      "grupo": "A (equivale a A1)",
+      "nivel_educativo": "",
+      "nivel": "Nivel CD 28, Nivel CD 27",
+      "plazas": "2 puestos",
+      "sistema": "libre designación",
+      "plazo": "quince días hábiles a contar desde la fecha de entrada en vigor de esta convocatoria",
+      "puestos": [
+        {
+          "codigo": "35370",
+          "denominacion": "Tecnico de apoyo",
+          "unidad": "Consejeria Medio Ambiente, Agricultura e Interior Viceconsejeria Medio Ambiente, Agricultura y Ordenación del Territorio Direccion General Transición Energética y Economía Circular Subdireccion General Estrategia y Calidad del Aire Area Análisis Ambiental de Planes y Programas",
+          "grupo": "A (equivale a A1)",
+          "nivel_cd": "28",
+          "especifico": "31.585,68 €",
+          "procedencia": "COMUNIDAD DE MADRID",
+          "cuerpos": [
+            "Vinculado a Cualquier Cuerpo O Escala (Admon A)"
+          ],
+          "localidad": "Madrid",
+          "jornada": "MAÑ.Y 2 TARDES",
+          "perfil": "Experiencia en la elaboración de informes ambientales sobre instrumentos de planeamiento · General y de desarrollo. · Experiencia en la tramitación de procedimientos de evaluación ambiental de planes y programas. · Conocimientos de legislación ambiental y urbanística."
+        },
+        {
+          "codigo": "88012",
+          "denominacion": "Tecnico de apoyo",
+          "unidad": "Consejeria Medio Ambiente, Agricultura e Interior Viceconsejeria Medio Ambiente, Agricultura y Ordenación del Territorio Direccion General Transición Energética y Economía Circular Subdireccion General Estrategia y Calidad del Aire Area Análisis Ambiental de Planes y Programas Unidad Tecnica de Aceleración y Simplicación",
+          "grupo": "A (equivale a A1)",
+          "nivel_cd": "27",
+          "especifico": "30.676,20 €",
+          "procedencia": "COMUNIDAD DE MADRID",
+          "cuerpos": [
+            "Técnicos Superiores Especialistas C.experimentales (Admon E)",
+            "Técnicos Superiores Medioambientales (Admon E)",
+            "Ingenieros y Arquitectos Superiores Ingeniería Superior Ord.rural e Ind.agr. (Admon E)",
+            "Ingenieros y Arquitectos Superiores Arquitectura Superior (Admon E)"
+          ],
+          "localidad": "Madrid",
+          "jornada": "MAÑ.Y 2 TARDES",
+          "perfil": "Experiencia en la elaboración de informes ambientales sobre instrumentos de planeamiento · General y planeamiento de desarrollo. · Experiencia en la tramitación de procedimientos de evaluación ambiental de planes y programas. · Conocimientos de legislación ambiental y urbanística."
+        }
+      ]
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/22/BOCM-20261222-18.PDF"
+  },
+  {
+    "cve": "BOCM-20261222-65",
+    "seccion": "III. ADMINISTRACIÓN LOCAL",
+    "subseccion": "",
+    "organismo": "Ayuntamiento de Colmenar Viejo",
+    "suborganismo": "",
+    "tipo": "Ofertas de empleo. Proceso selectivo",
+    "texto": "Colmenar Viejo. Ofertas de empleo. Proceso selectivo",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "No consta en el texto",
+      "grupo": "C2",
+      "nivel_educativo": "",
+      "nivel": "No consta en el texto",
+      "plazas": "1",
+      "sistema": "oposición",
+      "plazo": "veinte días hábiles contados a partir del siguiente al de la fecha de publicación de anuncio de esta convocatoria en el “Boletín Oficial del Estado”"
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/22/BOCM-20261222-65.PDF"
+  },
+  {
+    "cve": "BOCM-20261222-66",
+    "seccion": "III. ADMINISTRACIÓN LOCAL",
+    "subseccion": "",
+    "organismo": "Ayuntamiento de Colmenar Viejo",
+    "suborganismo": "",
+    "tipo": "Ofertas de empleo. Proceso selectivo",
+    "texto": "Colmenar Viejo. Ofertas de empleo. Proceso selectivo",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "Escala de Administración Especial; Subescala Personal de Oficios",
+      "grupo": "C1",
+      "nivel_educativo": "",
+      "nivel": "No consta en el texto",
+      "plazas": "1",
+      "sistema": "oposición",
+      "plazo": "veinte días hábiles contados a partir del siguiente al de la fecha de publicación de anuncio de esta convocatoria en el “Boletín Oficial del Estado”"
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/22/BOCM-20261222-66.PDF"
+  },
+  {
+    "cve": "BOCM-20261222-74",
+    "seccion": "III. ADMINISTRACIÓN LOCAL",
+    "subseccion": "",
+    "organismo": "Ayuntamiento de Miraflores de la Sierra",
+    "suborganismo": "",
+    "tipo": "Ofertas de empleo. Oferta empleo público",
+    "texto": "Miraflores de la Sierra. Ofertas de empleo. Oferta empleo público",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "No consta en el texto",
+      "grupo": "No consta en el texto",
+      "nivel_educativo": "",
+      "nivel": "No consta en el texto",
+      "plazas": "No consta en el texto",
+      "sistema": "concurso-oposición, oposición",
+      "plazo": "No consta en el texto"
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/22/BOCM-20261222-74.PDF"
+  },
+  {
+    "cve": "BOCM-20261222-75",
+    "seccion": "III. ADMINISTRACIÓN LOCAL",
+    "subseccion": "",
+    "organismo": "Ayuntamiento de Móstoles",
+    "suborganismo": "",
+    "tipo": "Ofertas de empleo. Proceso selectivo",
+    "texto": "Móstoles. Ofertas de empleo. Proceso selectivo",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "No consta en el texto",
+      "grupo": "No consta en el texto",
+      "nivel_educativo": "",
+      "nivel": "No consta en el texto",
+      "plazas": "No consta en el texto",
+      "sistema": "libre designación",
+      "plazo": "No consta en el texto"
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/22/BOCM-20261222-75.PDF"
+  },
+  {
+    "cve": "BOCM-20261222-76",
+    "seccion": "III. ADMINISTRACIÓN LOCAL",
+    "subseccion": "",
+    "organismo": "Ayuntamiento de Móstoles",
+    "suborganismo": "",
+    "tipo": "Ofertas de empleo. Proceso selectivo",
+    "texto": "Móstoles. Ofertas de empleo. Proceso selectivo",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "No consta en el texto",
+      "grupo": "No consta en el texto",
+      "nivel_educativo": "",
+      "nivel": "No consta en el texto",
+      "plazas": "No consta en el texto",
+      "sistema": "libre designación",
+      "plazo": "No consta en el texto"
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/22/BOCM-20261222-76.PDF"
+  },
+  {
+    "cve": "BOCM-20261222-84",
+    "seccion": "III. ADMINISTRACIÓN LOCAL",
+    "subseccion": "",
+    "organismo": "Ayuntamiento de San Fernando de Henares",
+    "suborganismo": "",
+    "tipo": "Ofertas de empleo. Proceso selectivo",
+    "texto": "San Fernando de Henares. Ofertas de empleo. Proceso selectivo",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "No consta en el texto",
+      "grupo": "A",
+      "nivel_educativo": "",
+      "nivel": "No consta en el texto",
+      "plazas": "1",
+      "sistema": "No consta en el texto",
+      "plazo": "No consta en el texto"
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/22/BOCM-20261222-84.PDF"
+  },
+  {
+    "cve": "BOCM-20261222-85",
+    "seccion": "III. ADMINISTRACIÓN LOCAL",
+    "subseccion": "",
+    "organismo": "Ayuntamiento de San Fernando de Henares",
+    "suborganismo": "",
+    "tipo": "Ofertas de empleo. Proceso selectivo",
+    "texto": "San Fernando de Henares. Ofertas de empleo. Proceso selectivo",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "No consta en el texto",
+      "grupo": "E",
+      "nivel_educativo": "",
+      "nivel": "No consta en el texto",
+      "plazas": "2",
+      "sistema": "No consta en el texto",
+      "plazo": "No consta en el texto"
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/22/BOCM-20261222-85.PDF"
+  },
+  {
+    "cve": "BOCM-20261222-86",
+    "seccion": "III. ADMINISTRACIÓN LOCAL",
+    "subseccion": "",
+    "organismo": "Ayuntamiento de San Fernando de Henares",
+    "suborganismo": "",
+    "tipo": "Ofertas de empleo. Proceso selectivo",
+    "texto": "San Fernando de Henares. Ofertas de empleo. Proceso selectivo",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "No consta en el texto",
+      "grupo": "E",
+      "nivel_educativo": "",
+      "nivel": "No consta en el texto",
+      "plazas": "1",
+      "sistema": "No consta en el texto",
+      "plazo": "No consta en el texto"
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/22/BOCM-20261222-86.PDF"
+  },
+  {
+    "cve": "BOCM-20261222-87",
+    "seccion": "III. ADMINISTRACIÓN LOCAL",
+    "subseccion": "",
+    "organismo": "Ayuntamiento de San Sebastián de los Reyes",
+    "suborganismo": "",
+    "tipo": "Ofertas de empleo. Proceso selectivo",
+    "texto": "San Sebastián de los Reyes. Ofertas de empleo. Proceso selectivo",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "No consta en el texto",
+      "grupo": "A1",
+      "nivel_educativo": "",
+      "nivel": "No consta en el texto",
+      "plazas": "1",
+      "sistema": "oposición",
+      "plazo": "No consta en el texto"
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/22/BOCM-20261222-87.PDF"
+  },
+  {
+    "cve": "BOCM-20261222-89",
+    "seccion": "III. ADMINISTRACIÓN LOCAL",
+    "subseccion": "",
+    "organismo": "Ayuntamiento de Torrejón de Ardoz",
+    "suborganismo": "",
+    "tipo": "Ofertas de empleo. Proceso selectivo",
+    "texto": "Torrejón de Ardoz. Ofertas de empleo. Proceso selectivo",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "No consta en el texto",
+      "grupo": "No consta en el texto",
+      "nivel_educativo": "",
+      "nivel": "No consta en el texto",
+      "plazas": "1",
+      "sistema": "concurso-oposición, promoción interna",
+      "plazo": "No consta en el texto"
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/22/BOCM-20261222-89.PDF"
+  },
+  {
+    "cve": "BOCM-20261222-97",
+    "seccion": "III. ADMINISTRACIÓN LOCAL",
+    "subseccion": "",
+    "organismo": "Mancomunidad del Sur",
+    "suborganismo": "",
+    "tipo": "Ofertas de empleo. Proceso selectivo",
+    "texto": "Mancomunidad del Sur. Ofertas de empleo. Proceso selectivo",
+    "vacante": true,
+    "detalle": {
+      "fuente": "regex",
+      "cuerpo": "No consta en el texto",
+      "grupo": "No consta en el texto",
+      "nivel_educativo": "",
+      "nivel": "No consta en el texto",
+      "plazas": "No consta en el texto",
+      "sistema": "No consta en el texto",
+      "plazo": "10 días hábiles desde el día siguiente a la publicación en el BOCM"
+    },
+    "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/22/BOCM-20261222-97.PDF"
+  }
+]
